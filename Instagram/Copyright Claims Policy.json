@@ -1,7 +1,7 @@
 {
-  "status": "ok",
+  "status": "failed",
   "event": {
-    "date": "2026-11-29T13:39:40.136Z",
+    "date": "2026-11-30T01:36:42.703Z",
     "serviceName": "Instagram",
     "sourceDocuments": [
       {
@@ -23,7 +23,7 @@
         ],
         "executeClientScripts": true,
         "mimeType": "text/html",
-        "snapshotId": "4f6eb185ed521a925ead15735361e9c8dc43ce6c"
+        "snapshotId": "08671ad94cb302d18545702379e76c1360c1e3bf"
       },
       {
         "id": "126382350847838",
@@ -40,7 +40,7 @@
         ],
         "executeClientScripts": true,
         "mimeType": "text/html",
-        "snapshotId": "946fb058ee7a58fafb2265a18a8a5d5875c98b82"
+        "snapshotId": "7d9e523b595e2b7f0c4416ff14846ebdedb298b4"
       },
       {
         "id": "222826637847963",
@@ -57,7 +57,7 @@
         ],
         "executeClientScripts": true,
         "mimeType": "text/html",
-        "snapshotId": "fbd0c34843c385d2a5a3b8ce98c42345a0915ef3"
+        "snapshotId": "86b56e57763f6128ed36a4cfa6673e8d96313d93"
       },
       {
         "id": "745146219025379",
@@ -78,7 +78,7 @@
         ],
         "executeClientScripts": true,
         "mimeType": "text/html",
-        "snapshotId": "ef7407a6aa957d88affeefcffd720816e9c85908"
+        "snapshotId": "fff0e6a7bdc33e2f2500452da43909e5f02f41ac"
       },
       {
         "id": "782489295246269",
@@ -99,7 +99,7 @@
         ],
         "executeClientScripts": true,
         "mimeType": "text/html",
-        "snapshotId": "a3f769bb44735a6c2b6a6a689351e3a855b555e2"
+        "snapshotId": "f301e202630914daa51cf3524ffe39a38a465494"
       },
       {
         "id": "1992178671014348",
@@ -120,7 +120,7 @@
         ],
         "executeClientScripts": true,
         "mimeType": "text/html",
-        "snapshotId": "18c6d7d0caabbd05ad3fadba51c638609a54a19b"
+        "snapshotId": "2834b86c7da9a12aa1e52e14880cb225d2267d23"
       },
       {
         "id": "1896184403962569",
@@ -141,7 +141,7 @@
         ],
         "executeClientScripts": true,
         "mimeType": "text/html",
-        "snapshotId": "49a855a462023a771113c985510f92972a2eda7e"
+        "snapshotId": "6adb1787ab8fd452bc1b722368f4c0e6e8e040aa"
       },
       {
         "id": "490539584843747",
@@ -162,7 +162,7 @@
         ],
         "executeClientScripts": true,
         "mimeType": "text/html",
-        "snapshotId": "54f4edce00b4acdaa7dddc08b54a67179ac73c47"
+        "snapshotId": "2b552a9cd2b13ae342f57fc08f97867b05c377e5"
       },
       {
         "id": "739368099602634",
@@ -183,7 +183,7 @@
         ],
         "executeClientScripts": true,
         "mimeType": "text/html",
-        "snapshotId": "9136d18e18e66263f35233816e9b03c36cd0a4a6"
+        "snapshotId": "5271a688222a5f2ebd584c3e6072140348a62344"
       },
       {
         "id": "354736791367645",
@@ -204,7 +204,7 @@
         ],
         "executeClientScripts": true,
         "mimeType": "text/html",
-        "snapshotId": "3af8134aecc072bd0be36d8bb2a3f2585483a29c"
+        "snapshotId": "f48776d046c918a9b9e3b8b95b840cdf181f4935"
       },
       {
         "id": "116455299019699",
@@ -225,7 +225,7 @@
         ],
         "executeClientScripts": true,
         "mimeType": "text/html",
-        "snapshotId": "90ac814dcb421ee77e9c6401761ccc60febcbca3"
+        "snapshotId": "1b8465d9e6c18e4304c32b71288b16fde35ef9a2"
       },
       {
         "id": "113605816019642",
@@ -246,7 +246,7 @@
         ],
         "executeClientScripts": true,
         "mimeType": "text/html",
-        "snapshotId": "acc33cd4b623e7f7a5f1d34725e66673551fc6b1"
+        "snapshotId": "a9ec66d6cff976a0cdafed6009705c6c006ab346"
       },
       {
         "id": "1445818549016877",
@@ -267,7 +267,7 @@
         ],
         "executeClientScripts": true,
         "mimeType": "text/html",
-        "snapshotId": "73680b4e8d7c925accb129b061e1d6c2fe5d5e93"
+        "snapshotId": "aec2df1acf91677bd4e4f26b7a42c70d4909cdbe"
       },
       {
         "id": "1586774981367195",
@@ -288,7 +288,7 @@
         ],
         "executeClientScripts": true,
         "mimeType": "text/html",
-        "snapshotId": "5b55b4782b5e8c378d262f3c67dc7cd83349d293"
+        "snapshotId": "107a4cbb8ea947f10a6f43e7051f257de936d3ff"
       },
       {
         "id": "697328657009330",
@@ -309,7 +309,7 @@
         ],
         "executeClientScripts": true,
         "mimeType": "text/html",
-        "snapshotId": "d2afe4d49d6c3f442e50bb48e77ab99db2eecfed"
+        "snapshotId": "d1840de45dae59b320f806eacf997c33e01f2074"
       },
       {
         "id": "277982542336146",
@@ -330,7 +330,7 @@
         ],
         "executeClientScripts": true,
         "mimeType": "text/html",
-        "snapshotId": "a3751accca1fab29f93ddb2bd685a164ffe228bf"
+        "snapshotId": "393b27fbd303d90416703cf1edbb41825550701d"
       },
       {
         "id": "1624041234305603",
@@ -351,7 +351,7 @@
         ],
         "executeClientScripts": true,
         "mimeType": "text/html",
-        "snapshotId": "096fe54ebcff0a6661fbe1609fab361d613ec906"
+        "snapshotId": "6c279014b5abe3feb891919eb51eb37a17a4e931"
       },
       {
         "id": "625821030869776",
@@ -372,7 +372,7 @@
         ],
         "executeClientScripts": true,
         "mimeType": "text/html",
-        "snapshotId": "e33f77f2505046c10f357a59c70dcd3e84c98117"
+        "snapshotId": "8b2a833f16da04376728295c316d17f8a391ec21"
       },
       {
         "id": "589322221078523",
@@ -393,7 +393,7 @@
         ],
         "executeClientScripts": true,
         "mimeType": "text/html",
-        "snapshotId": "27c021495093ccee9a0caaad232d1ad9f4484ac2"
+        "snapshotId": "55085d4ee10339491ef94016058322ac1205d53e"
       },
       {
         "id": "454257084652404",
@@ -414,7 +414,7 @@
         ],
         "executeClientScripts": true,
         "mimeType": "text/html",
-        "snapshotId": "89586bd7de9a8f6907685a82183ef34170c69416"
+        "snapshotId": "dcf152ebf892f20b2028dff66177bfeebf362c86"
       },
       {
         "id": "585021874940806",
@@ -435,7 +435,7 @@
         ],
         "executeClientScripts": true,
         "mimeType": "text/html",
-        "snapshotId": "678f00f79e695c23a42c9f4b9e55f29899d32acd"
+        "snapshotId": "14d0f3b3284fe3ccdcf73c32193ceea4e58fe420"
       },
       {
         "id": "366993040573305",
@@ -456,7 +456,7 @@
         ],
         "executeClientScripts": true,
         "mimeType": "text/html",
-        "snapshotId": "18e8911a5df2da20c3f744446d2a6fc35923476a"
+        "snapshotId": "12a6c1dda689c2ccb004810e336c3a2237f4c724"
       },
       {
         "id": "746718085394495",
@@ -477,7 +477,7 @@
         ],
         "executeClientScripts": true,
         "mimeType": "text/html",
-        "snapshotId": "51662bb183222e7c2f8373eaeafaaf1fb3a59914"
+        "snapshotId": "3ffffc413fe0785af55bcec45067f0f94a12bd58"
       },
       {
         "id": "275268756304020",
@@ -498,7 +498,7 @@
         ],
         "executeClientScripts": true,
         "mimeType": "text/html",
-        "snapshotId": "21635d14fc65e1bff46a30d9c923d8f8bb735017"
+        "snapshotId": "6c094e6cb1741e67c6ed9abed1da36ad70fb9a96"
       },
       {
         "id": "693466877515116",
@@ -519,7 +519,7 @@
         ],
         "executeClientScripts": true,
         "mimeType": "text/html",
-        "snapshotId": "182eec002027fb67bb85033349aa84b13ddaa97c"
+        "snapshotId": "f4a3965ec05f5f8d0d086d0453a228188d617f27"
       },
       {
         "id": "1904208239817294",
@@ -540,7 +540,7 @@
         ],
         "executeClientScripts": true,
         "mimeType": "text/html",
-        "snapshotId": "13a38ee79fdc4cc3c3155e3058c249c3b7bb667c"
+        "snapshotId": "1db6a839df8666f3145466f2a2eb63114fb8a0bb"
       },
       {
         "id": "902013803270727",
@@ -561,7 +561,7 @@
         ],
         "executeClientScripts": true,
         "mimeType": "text/html",
-        "snapshotId": "49afd4200c203003e871f8955384a319de34ad13"
+        "snapshotId": "1ad9c20b3d50a74550a3d43561d9ff6365975d02"
       },
       {
         "id": "346906112398235",
@@ -582,7 +582,7 @@
         ],
         "executeClientScripts": true,
         "mimeType": "text/html",
-        "snapshotId": "4e05c48a21fbf3b88c777bdab765739def6c8fcc"
+        "snapshotId": "3638ea098f57d1fb176757988ab1756e34c09e10"
       },
       {
         "id": "606967612731648",
@@ -603,7 +603,7 @@
         ],
         "executeClientScripts": true,
         "mimeType": "text/html",
-        "snapshotId": "ddc7349218f07be318beb0b66eb810accbf06d56"
+        "snapshotId": "5fb88c14f281b8de306d13f38fe4ab225f396646"
       },
       {
         "id": "349865072108966",
@@ -624,7 +624,7 @@
         ],
         "executeClientScripts": true,
         "mimeType": "text/html",
-        "snapshotId": "3058bb5b61eb01290ab9d587b93d8f5c1c0db9ec"
+        "snapshotId": "f1d27e115667c0436fb2cb1e034f1fb1f2f6f4ff"
       },
       {
         "id": "499796697033328",
@@ -645,7 +645,7 @@
         ],
         "executeClientScripts": true,
         "mimeType": "text/html",
-        "snapshotId": "19c3defee7a08e71966fa57c3d4f081efbfe594d"
+        "snapshotId": "df2e3759f52964f149b95b2f301e5573299408c3"
       },
       {
         "id": "752100651636285",
@@ -666,7 +666,7 @@
         ],
         "executeClientScripts": true,
         "mimeType": "text/html",
-        "snapshotId": "5848ee55b8473e0834d26a7dd43798593e344bc8"
+        "snapshotId": "a87877b52838caa3f6a07363140582aba34fef4d"
       },
       {
         "id": "739368099602634",
@@ -687,7 +687,7 @@
         ],
         "executeClientScripts": true,
         "mimeType": "text/html",
-        "snapshotId": "9136d18e18e66263f35233816e9b03c36cd0a4a6"
+        "snapshotId": "5271a688222a5f2ebd584c3e6072140348a62344"
       },
       {
         "id": "1500571290191298",
@@ -708,7 +708,7 @@
         ],
         "executeClientScripts": true,
         "mimeType": "text/html",
-        "snapshotId": "fbd51ebb7c90df45c55d540e3e38c8eedeac4d99"
+        "snapshotId": "0ae29ea103f51ca5b8857ba58ca5bde489ed2509"
       },
       {
         "id": "244286600038698",
@@ -729,7 +729,7 @@
         ],
         "executeClientScripts": true,
         "mimeType": "text/html",
-        "snapshotId": "55ebc7ac4cbdb06430eda463a3eabdb860cdcafe"
+        "snapshotId": "dbd9299f68d378958505f8ecbfa93612e0992378"
       },
       {
         "id": "1586774981367195",
@@ -750,7 +750,7 @@
         ],
         "executeClientScripts": true,
         "mimeType": "text/html",
-        "snapshotId": "5b55b4782b5e8c378d262f3c67dc7cd83349d293"
+        "snapshotId": "107a4cbb8ea947f10a6f43e7051f257de936d3ff"
       },
       {
         "id": "1921828231475726",
@@ -771,7 +771,7 @@
         ],
         "executeClientScripts": true,
         "mimeType": "text/html",
-        "snapshotId": "97971cf8922cf510785daeaef9af0a48b95a3c75"
+        "snapshotId": "7091825d9a575d01c6aa36e8110f15bbb147c1ad"
       },
       {
         "id": "625821030869776",
@@ -792,7 +792,7 @@
         ],
         "executeClientScripts": true,
         "mimeType": "text/html",
-        "snapshotId": "e33f77f2505046c10f357a59c70dcd3e84c98117"
+        "snapshotId": "8b2a833f16da04376728295c316d17f8a391ec21"
       },
       {
         "id": "2039132876317734",
@@ -813,7 +813,7 @@
         ],
         "executeClientScripts": true,
         "mimeType": "text/html",
-        "snapshotId": "a1330e0801aab8f27e6be29d4032cd9a65205da5"
+        "snapshotId": "86c48e41245133b2169aa53d937413a88a6dc5ee"
       },
       {
         "id": "454257084652404",
@@ -834,7 +834,7 @@
         ],
         "executeClientScripts": true,
         "mimeType": "text/html",
-        "snapshotId": "89586bd7de9a8f6907685a82183ef34170c69416"
+        "snapshotId": "dcf152ebf892f20b2028dff66177bfeebf362c86"
       },
       {
         "id": "1624041234305603",
@@ -855,7 +855,7 @@
         ],
         "executeClientScripts": true,
         "mimeType": "text/html",
-        "snapshotId": "096fe54ebcff0a6661fbe1609fab361d613ec906"
+        "snapshotId": "6c279014b5abe3feb891919eb51eb37a17a4e931"
       },
       {
         "id": "752100651636285",
@@ -876,7 +876,7 @@
         ],
         "executeClientScripts": true,
         "mimeType": "text/html",
-        "snapshotId": "5848ee55b8473e0834d26a7dd43798593e344bc8"
+        "snapshotId": "a87877b52838caa3f6a07363140582aba34fef4d"
       },
       {
         "id": "116455299019699",
@@ -897,7 +897,7 @@
         ],
         "executeClientScripts": true,
         "mimeType": "text/html",
-        "snapshotId": "90ac814dcb421ee77e9c6401761ccc60febcbca3"
+        "snapshotId": "1b8465d9e6c18e4304c32b71288b16fde35ef9a2"
       },
       {
         "id": "364771763628260",
@@ -918,7 +918,7 @@
         ],
         "executeClientScripts": true,
         "mimeType": "text/html",
-        "snapshotId": "6619c550e082bca200c572f03bae28b317d8f311"
+        "snapshotId": "f6b3a500a4f75af20b904799a456a3049a28906b"
       },
       {
         "id": "843303212369793",
@@ -939,7 +939,7 @@
         ],
         "executeClientScripts": true,
         "mimeType": "text/html",
-        "snapshotId": "0977d75956554ccc68181c59c9d156021664c1e9"
+        "snapshotId": "5508e34af02c47f3d7dbd2a32f4bf8722e83ae85"
       },
       {
         "id": "275268756304020",
@@ -960,7 +960,7 @@
         ],
         "executeClientScripts": true,
         "mimeType": "text/html",
-        "snapshotId": "21635d14fc65e1bff46a30d9c923d8f8bb735017"
+        "snapshotId": "6c094e6cb1741e67c6ed9abed1da36ad70fb9a96"
       },
       {
         "id": "576171622509150",
@@ -981,7 +981,7 @@
         ],
         "executeClientScripts": true,
         "mimeType": "text/html",
-        "snapshotId": "5a0ad8aef893007a19fecb9d89aa4b3e8ed123a1"
+        "snapshotId": "795ed84805f723f43a28007c941097b86ebd50b3"
       },
       {
         "id": "help-instagram-1417735471763678",
@@ -1006,8 +1006,12 @@
         ],
         "executeClientScripts": true,
         "mimeType": "text/html",
-        "snapshotId": "3e62a38d9771810738ca7c4b069bd528272fb8e0"
+        "snapshotId": "3895e9b102cf86536570ed9d0e3395c5613fce65"
       }
+    ],
+    "reasons": [
+      "[extraction] Extract failed: The provided selector \"[\"#help-center-faq-page-container\"]\" has no match in the web page at 'https://help.instagram.com/535503073130320/'. This could be due to elements being removed before content selection if \"remove\" and \"select\" selectors match the same content.",
+      "[extraction] Extract failed: The provided selector \"[\"div[role=\\\"main\\\"]\"]\" has no match in the web page at 'https://help.instagram.com/222826637847963?helpref=faq_content'. This could be due to elements being removed before content selection if \"remove\" and \"select\" selectors match the same content."
     ]
   }
 }

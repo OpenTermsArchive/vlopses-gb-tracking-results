@@ -1,7 +1,7 @@
 {
-  "status": "ok",
+  "status": "failed",
   "event": {
-    "date": "2026-09-30T01:54:17.543Z",
+    "date": "2026-11-30T13:50:44.283Z",
     "serviceName": "TikTok",
     "sourceDocuments": [
       {
@@ -15,7 +15,7 @@
         ],
         "executeClientScripts": true,
         "mimeType": "text/html",
-        "snapshotId": "6898927ebce02aaa83aa449c463a80e470949027"
+        "snapshotId": "7447f134d92923dc78f8e9053cbc425ed7910d96"
       },
       {
         "id": "i18n-official-policy-business-products-terms",
@@ -25,7 +25,7 @@
         ],
         "executeClientScripts": true,
         "mimeType": "text/html",
-        "snapshotId": "ea17dd6e10d5ad12e9727776b1ce78c2e6373afa"
+        "snapshotId": "2a28c5320a51508a9dc02e8a67f17213e480e2d2"
       },
       {
         "id": "i18n-official-policy-commercial-terms-of-service",
@@ -35,7 +35,7 @@
         ],
         "executeClientScripts": true,
         "mimeType": "text/html",
-        "snapshotId": "e7dd01c18e272e0c8bfd91e41f61dbe7523734ea"
+        "snapshotId": "554d0e8e41eef96cc46fdb5c0c04b4014c36242b"
       },
       {
         "id": "i18n-official-policy-advertising-terms",
@@ -45,8 +45,11 @@
         ],
         "executeClientScripts": true,
         "mimeType": "text/html",
-        "snapshotId": "e0bd999903f154f1a31132932da1b3042c2b1098"
+        "snapshotId": "d240ef1bbcd7e0128a0dace4af3336b954472a57"
       }
+    ],
+    "reasons": [
+      "[extraction] Extract failed: The provided selector \"[\"#articleContainer\"]\" matches an empty content in the web page at 'https://ads.tiktok.com/i18n/official/policy/business-products-terms'"
     ]
   }
 }

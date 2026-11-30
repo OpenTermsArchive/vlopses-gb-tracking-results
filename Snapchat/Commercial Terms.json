@@ -1,7 +1,7 @@
 {
   "status": "failed",
   "event": {
-    "date": "2026-11-29T13:45:21.096Z",
+    "date": "2026-11-30T01:43:07.595Z",
     "serviceName": "Snapchat",
     "sourceDocuments": [
       {
@@ -16,7 +16,7 @@
         "fetch": "https://www.snap.com/terms/snap-audience-match",
         "select": ".sdsm-page",
         "mimeType": "text/html",
-        "snapshotId": "433bb7f294a14eaf9ce07185fc1dce02a0dcbb34"
+        "snapshotId": "abfedbdfa3c3f02199de8bae539dc507fc6f36cf"
       },
       {
         "id": "terms-cst",
@@ -30,7 +30,7 @@
         "fetch": "https://www.snap.com/terms/catalog",
         "select": ".sdsm-page",
         "mimeType": "text/html",
-        "snapshotId": "77dcc43901f5f6819821332122a49eca5543d658"
+        "snapshotId": "667bf120916589877d0fe9138a041cfec3cd3cbd"
       },
       {
         "id": "terms-self-serve-advertising",
@@ -51,18 +51,19 @@
         "fetch": "https://www.snap.com/terms/business-services",
         "select": ".sdsm-page",
         "mimeType": "text/html",
-        "snapshotId": "6a7da52f79c3204edf070011e29f60ff330a6cf2"
+        "snapshotId": "2d11661e8b76d5b6f3b89d582b04ca10091524f1"
       },
       {
         "id": "terms-payment",
         "fetch": "https://www.snap.com/terms/payment",
         "select": ".sdsm-page",
         "mimeType": "text/html",
-        "snapshotId": "6da6331ec0fcdada0beab0ecb9191bc8d5cde969"
+        "snapshotId": "de594b1836679ba625463c13d38ac90a9076f3bd"
       }
     ],
     "reasons": [
-      "[extraction] Extract failed: The provided selector \".sdsm-page\" matches an empty content in the web page at 'https://www.snap.com/terms/payment'"
+      "[extraction] Extract failed: The provided selector \".sdsm-page\" matches an empty content in the web page at 'https://www.snap.com/terms/snap-audience-match'",
+      "[extraction] Extract failed: The provided selector \".sdsm-page\" matches an empty content in the web page at 'https://www.snap.com/terms/business-services'"
     ]
   }
 }

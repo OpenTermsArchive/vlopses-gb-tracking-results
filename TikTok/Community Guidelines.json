@@ -1,7 +1,7 @@
 {
   "status": "ok",
   "event": {
-    "date": "2026-11-16T01:49:35.211Z",
+    "date": "2026-11-30T14:05:34.672Z",
     "serviceName": "TikTok",
     "sourceDocuments": [
       {
@@ -16,7 +16,7 @@
         ],
         "executeClientScripts": true,
         "mimeType": "text/html",
-        "snapshotId": "a93a428d5d435dd9ec3ce34e29507c370b0f7e17"
+        "snapshotId": "ca39801920029c8dc388dfc293f00485b4da1bbe"
       },
       {
         "id": "community-guidelines-en-community-principles",
@@ -30,7 +30,7 @@
         ],
         "executeClientScripts": true,
         "mimeType": "text/html",
-        "snapshotId": "e38e4ab537eac06d9a25535f6ef6e211c52141ac"
+        "snapshotId": "d362500002cc0077b5473f74bfbb06f0306affe3"
       },
       {
         "id": "safety-en-policies-and-engagement-youth-safety",
@@ -44,7 +44,7 @@
         ],
         "executeClientScripts": true,
         "mimeType": "text/html",
-        "snapshotId": "0a4a4b845c29220f3ac7b03ff8f7ff26edc6084d"
+        "snapshotId": "528de5978bebb00fb3998bd475247986589b6ba1"
       },
       {
         "id": "community-guidelines-en-safety-civility",
@@ -58,7 +58,7 @@
         ],
         "executeClientScripts": true,
         "mimeType": "text/html",
-        "snapshotId": "674a3d79e15d048b9e95465cf7aeec7c20da039b"
+        "snapshotId": "8ae85d6966672f26e5e023a2cbd394bb547eb9bc"
       },
       {
         "id": "community-guidelines-en-mental-behavioral-health",
@@ -72,7 +72,7 @@
         ],
         "executeClientScripts": true,
         "mimeType": "text/html",
-        "snapshotId": "793dbff4e3f3a67554dae8af91fedbb368896cec"
+        "snapshotId": "2ec0082936a3d452da04914738c4864db3630f58"
       },
       {
         "id": "community-guidelines-en-sensitive-mature-themes",
@@ -86,7 +86,7 @@
         ],
         "executeClientScripts": true,
         "mimeType": "text/html",
-        "snapshotId": "142d05ca1e27ded7cd48853a6ae047279b232bd5"
+        "snapshotId": "3b9e218b7700c89c84c7ab9f627289266c0e2b1c"
       },
       {
         "id": "community-guidelines-en-integrity-authenticity",
@@ -100,7 +100,7 @@
         ],
         "executeClientScripts": true,
         "mimeType": "text/html",
-        "snapshotId": "6229f763e2807b9eced09d041c16d581fc2115d7"
+        "snapshotId": "ba6ba9a23e825d1f1f441aee76d61db712696efc"
       },
       {
         "id": "community-guidelines-en-regulated-commercial-activities",
@@ -114,7 +114,7 @@
         ],
         "executeClientScripts": true,
         "mimeType": "text/html",
-        "snapshotId": "84fef979d1677be7dfe274d581a8c04f8cce3b09"
+        "snapshotId": "3814cfe0ce241be5716d14721694889954921716"
       },
       {
         "id": "community-guidelines-en-privacy-security",
@@ -128,7 +128,7 @@
         ],
         "executeClientScripts": true,
         "mimeType": "text/html",
-        "snapshotId": "c10bf0a941f2b13ffb3056bfacac1046745d3117"
+        "snapshotId": "efb1d4b47e2d4169b643d326f5a4c6c859a51491"
       },
       {
         "id": "safety-en-policies-and-engagement-fyf-standards",
@@ -142,7 +142,7 @@
         ],
         "executeClientScripts": true,
         "mimeType": "text/html",
-        "snapshotId": "04e719edc774302a17cb9a8e67a58f9f6f746860"
+        "snapshotId": "409d8fc01f5a6f16ee75b4c4f572f3b9f922ed80"
       },
       {
         "id": "community-guidelines-en-accounts-features",
@@ -156,7 +156,7 @@
         ],
         "executeClientScripts": true,
         "mimeType": "text/html",
-        "snapshotId": "41347e5ec6f00424444b7a8af54879fb8d5299af"
+        "snapshotId": "f2c9174beb18cd2f57235581260d1a41ffaa7f5e"
       },
       {
         "id": "community-guidelines-en-enforcement",
@@ -170,8 +170,13 @@
         ],
         "executeClientScripts": true,
         "mimeType": "text/html",
-        "snapshotId": "1ad3d16b0fd3b62a41724f9a1a048bd1ba83d3a7"
+        "snapshotId": "610a0605caa4aa697707d57a60c81bbed4b63ee9"
       }
-    ]
+    ],
+    "transientError": {
+      "reasons": [
+        "[fetch] Fetch failed: Received HTTP code 502 when trying to fetch 'https://www.tiktok.com/community-guidelines/en/mental-behavioral-health/?cgversion=2025H2update'"
+      ]
+    }
   }
 }

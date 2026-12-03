@@ -1,7 +1,7 @@
 {
   "status": "failed",
   "event": {
-    "date": "2026-12-02T13:46:16.777Z",
+    "date": "2026-12-03T01:47:51.154Z",
     "serviceName": "Snapchat",
     "sourceDocuments": [
       {
@@ -16,7 +16,7 @@
         "fetch": "https://www.snap.com/terms/snap-audience-match",
         "select": ".sdsm-page",
         "mimeType": "text/html",
-        "snapshotId": "bdb37da8ae79fdbd8c5abf4d48ba61d2a4e48c45"
+        "snapshotId": "acf9ae5313cfeef0926ee2f15dc0cb272b4dfb44"
       },
       {
         "id": "terms-cst",
@@ -30,7 +30,7 @@
         "fetch": "https://www.snap.com/terms/catalog",
         "select": ".sdsm-page",
         "mimeType": "text/html",
-        "snapshotId": "d1be11094b4aa61e70119a244b0a0485a4bf947a"
+        "snapshotId": "fb9b06b2da2e6ed5dfde7624ee0c77f6ac8e3872"
       },
       {
         "id": "terms-self-serve-advertising",
@@ -51,18 +51,20 @@
         "fetch": "https://www.snap.com/terms/business-services",
         "select": ".sdsm-page",
         "mimeType": "text/html",
-        "snapshotId": "f386d8907f2d319f1f9a36ec7da93ee93032ecbd"
+        "snapshotId": "c1802e89da7e9f36634065e7e004e56df0d2937e"
       },
       {
         "id": "terms-payment",
         "fetch": "https://www.snap.com/terms/payment",
         "select": ".sdsm-page",
         "mimeType": "text/html",
-        "snapshotId": "a4d51e4194f633673c2e684fe531f340e6cfb3a1"
+        "snapshotId": "75e35342da37baecb4de028fa5c30fc2fba161f1"
       }
     ],
     "reasons": [
-      "[extraction] Extract failed: The provided selector \".sdsm-page\" matches an empty content in the web page at 'https://www.snap.com/terms/cst'"
+      "[extraction] Extract failed: The provided selector \".sdsm-page\" matches an empty content in the web page at 'https://www.snap.com/terms/cst'",
+      "[extraction] Extract failed: The provided selector \".sdsm-page\" matches an empty content in the web page at 'https://www.snap.com/terms/catalog'",
+      "[extraction] Extract failed: The provided selector \".sdsm-page\" matches an empty content in the web page at 'https://www.snap.com/terms/payment'"
     ]
   }
 }

@@ -1,7 +1,7 @@
 {
   "status": "failed",
   "event": {
-    "date": "2026-12-04T01:44:30.078Z",
+    "date": "2026-12-04T13:44:14.972Z",
     "serviceName": "Snapchat",
     "sourceDocuments": [
       {
@@ -16,7 +16,7 @@
         "fetch": "https://www.snap.com/terms/snap-audience-match",
         "select": ".sdsm-page",
         "mimeType": "text/html",
-        "snapshotId": "b237cfdb2369d084891fe498f1b62b702e926a33"
+        "snapshotId": "a638cf7017aecbae577c82637f6c130a851e3e0b"
       },
       {
         "id": "terms-cst",
@@ -30,7 +30,7 @@
         "fetch": "https://www.snap.com/terms/catalog",
         "select": ".sdsm-page",
         "mimeType": "text/html",
-        "snapshotId": "7c46169960dd8e6df1ee69322ced37646ae4055a"
+        "snapshotId": "afb8b99e35f03691b7f493cbfb7fc5af7cfdc2ea"
       },
       {
         "id": "terms-self-serve-advertising",
@@ -51,20 +51,19 @@
         "fetch": "https://www.snap.com/terms/business-services",
         "select": ".sdsm-page",
         "mimeType": "text/html",
-        "snapshotId": "546921b61e6d03edc175349110df29b24b4b804a"
+        "snapshotId": "bebba4a6d80c1d5a70095d427c07a1dea17b4973"
       },
       {
         "id": "terms-payment",
         "fetch": "https://www.snap.com/terms/payment",
         "select": ".sdsm-page",
         "mimeType": "text/html",
-        "snapshotId": "fe4cbef528728606ab0597312145821c9bcc9ba1"
+        "snapshotId": "e5a1801aab99df81ef136d50392f3941ec46d748"
       }
     ],
     "reasons": [
       "[extraction] Extract failed: The provided selector \".sdsm-page\" matches an empty content in the web page at 'https://www.snap.com/terms/self-serve-advertising'",
-      "[extraction] Extract failed: The provided selector \".sdsm-page\" matches an empty content in the web page at 'https://www.snap.com/terms/business-services'",
-      "[extraction] Extract failed: The provided selector \".sdsm-page\" matches an empty content in the web page at 'https://www.snap.com/terms/payment'"
+      "[extraction] Extract failed: The provided selector \".sdsm-page\" matches an empty content in the web page at 'https://www.snap.com/terms/business-services'"
     ]
   }
 }

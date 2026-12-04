@@ -1,7 +1,7 @@
 {
   "status": "failed",
   "event": {
-    "date": "2026-12-04T02:00:41.136Z",
+    "date": "2026-12-04T14:01:26.569Z",
     "serviceName": "Bing",
     "sourceDocuments": [
       {
@@ -30,8 +30,8 @@
           "a.copilot_brand"
         ],
         "executeClientScripts": true,
-        "mimeType": "text/html",
-        "snapshotId": "8faf9d267a87bdd5cb92394c534ca99e9ace9d04"
+        "mimeType": null,
+        "snapshotId": null
       },
       {
         "id": "",
@@ -44,7 +44,7 @@
         ],
         "executeClientScripts": true,
         "mimeType": "text/html",
-        "snapshotId": "25a34349aafc7685410f5b80aec2a830930583a8"
+        "snapshotId": "916e080b6e505772fe6a4633c9ecd98c16f797a6"
       },
       {
         "id": "en-gb-legal-terms-of-use",
@@ -59,7 +59,7 @@
         ],
         "executeClientScripts": true,
         "mimeType": "text/html",
-        "snapshotId": "7abd5c8f508884bce6842818fcd7d0342c601f0b"
+        "snapshotId": "e9f035fd27d7cb1a72c48e239b8f7ba0b4f9929f"
       },
       {
         "id": "terms-EndUserTerms",
@@ -80,7 +80,8 @@
       }
     ],
     "reasons": [
-      "[fetch] Fetch failed: Timed out after 30 seconds when trying to fetch 'https://www.microsoft.com/en-gb/servicesagreement'"
+      "[fetch] Fetch failed: Timed out after 30 seconds when trying to fetch 'https://www.microsoft.com/en-gb/servicesagreement'",
+      "[fetch] Fetch failed: Timed out after 30 seconds when trying to fetch 'https://www.microsoft.com/en-gb/microsoft-copilot/for-individuals/termsofuse'"
     ]
   }
 }

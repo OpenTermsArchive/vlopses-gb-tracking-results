@@ -1,7 +1,7 @@
 {
   "status": "failed",
   "event": {
-    "date": "2026-12-03T02:05:11.257Z",
+    "date": "2026-12-04T02:00:41.136Z",
     "serviceName": "Bing",
     "sourceDocuments": [
       {
@@ -17,8 +17,8 @@
           "span"
         ],
         "executeClientScripts": true,
-        "mimeType": "text/html",
-        "snapshotId": "6456367023ce04cdd0ef85ea595e7b0cba65676c"
+        "mimeType": null,
+        "snapshotId": null
       },
       {
         "id": "en-gb-microsoft-copilot-for-individuals-termsofuse",
@@ -31,7 +31,7 @@
         ],
         "executeClientScripts": true,
         "mimeType": "text/html",
-        "snapshotId": "4f080811f694672677757d924d35daadb0f91170"
+        "snapshotId": "8faf9d267a87bdd5cb92394c534ca99e9ace9d04"
       },
       {
         "id": "",
@@ -44,7 +44,7 @@
         ],
         "executeClientScripts": true,
         "mimeType": "text/html",
-        "snapshotId": "dc4bfa6d69b5c2852420209b551854515408d6ce"
+        "snapshotId": "25a34349aafc7685410f5b80aec2a830930583a8"
       },
       {
         "id": "en-gb-legal-terms-of-use",
@@ -59,7 +59,7 @@
         ],
         "executeClientScripts": true,
         "mimeType": "text/html",
-        "snapshotId": "c8aae6d003320e9e37ba2d6f7cdb97458185556a"
+        "snapshotId": "7abd5c8f508884bce6842818fcd7d0342c601f0b"
       },
       {
         "id": "terms-EndUserTerms",
@@ -76,11 +76,11 @@
         ],
         "executeClientScripts": true,
         "mimeType": "text/html",
-        "snapshotId": "26cf37c5e885312dfec3673656f6c09beb29fcd9"
+        "snapshotId": null
       }
     ],
     "reasons": [
-      "[extraction] Extract failed: The provided selector \"[\"#mainContent\"]\" has no match in the web page at 'https://www.microsoft.com/en-gb/microsoft-copilot/for-individuals/termsofuse'. This could be due to elements being removed before content selection if \"remove\" and \"select\" selectors match the same content."
+      "[fetch] Fetch failed: Timed out after 30 seconds when trying to fetch 'https://www.microsoft.com/en-gb/servicesagreement'"
     ]
   }
 }

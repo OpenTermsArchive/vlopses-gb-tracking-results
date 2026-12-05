@@ -1,7 +1,7 @@
 {
   "status": "ok",
   "event": {
-    "date": "2026-12-04T14:04:57.218Z",
+    "date": "2026-12-05T01:51:11.234Z",
     "serviceName": "TikTok",
     "sourceDocuments": [
       {
@@ -172,11 +172,6 @@
         "mimeType": "text/html",
         "snapshotId": "59a36af0f5b7725dcbbda138823343156cfd2c3c"
       }
-    ],
-    "transientError": {
-      "reasons": [
-        "[fetch] Fetch failed: Received HTTP code 502 when trying to fetch 'https://www.tiktok.com/community-guidelines/en/mental-behavioral-health/?cgversion=2025H2update'"
-      ]
-    }
+    ]
   }
 }

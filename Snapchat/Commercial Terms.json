@@ -1,7 +1,7 @@
 {
   "status": "failed",
   "event": {
-    "date": "2026-12-06T13:44:26.495Z",
+    "date": "2026-12-07T01:45:15.007Z",
     "serviceName": "Snapchat",
     "sourceDocuments": [
       {
@@ -9,7 +9,7 @@
         "fetch": "https://www.snap.com/terms/snap-conversion",
         "select": ".sdsm-page",
         "mimeType": "text/html",
-        "snapshotId": "41fffd9d29255d5ad5d71a3507b4605b653db1d6"
+        "snapshotId": "04eb7cf84ec0e23c9ebd782414f5218221514132"
       },
       {
         "id": "terms-snap-audience-match",
@@ -23,28 +23,28 @@
         "fetch": "https://www.snap.com/terms/cst",
         "select": ".sdsm-page",
         "mimeType": "text/html",
-        "snapshotId": "b49081bf2dd040644a5927b27d962258b93e031c"
+        "snapshotId": "9cb2d0da39801084572156c789f5c967bdd01193"
       },
       {
         "id": "terms-catalog",
         "fetch": "https://www.snap.com/terms/catalog",
         "select": ".sdsm-page",
         "mimeType": "text/html",
-        "snapshotId": "43d97ddd6dc07a9fcfcf0edb51f2ad3f0a6e9396"
+        "snapshotId": "64f5b15c6ef70c25903bf372b20e2fbf1038dc4e"
       },
       {
         "id": "terms-self-serve-advertising",
         "fetch": "https://www.snap.com/terms/self-serve-advertising",
         "select": ".sdsm-page",
         "mimeType": "text/html",
-        "snapshotId": "0d78a034a49d5cd79c5486e3c93f0c1ffe5034e3"
+        "snapshotId": "79f0b64fee3ae2bc1cb521302bb219a559930477"
       },
       {
         "id": "terms-local",
         "fetch": "https://www.snap.com/terms/local",
         "select": ".sdsm-page",
         "mimeType": "text/html",
-        "snapshotId": "fc8cfc64dee7e949523f86b647be82a54175fe17"
+        "snapshotId": "c0d727d0ba4d3487112dabc52a526efb3ef5d125"
       },
       {
         "id": "terms-business-services",
@@ -62,7 +62,6 @@
       }
     ],
     "reasons": [
-      "[extraction] Extract failed: The provided selector \".sdsm-page\" matches an empty content in the web page at 'https://www.snap.com/terms/snap-conversion'",
       "[extraction] Extract failed: The provided selector \".sdsm-page\" matches an empty content in the web page at 'https://www.snap.com/terms/business-services'",
       "[extraction] Extract failed: The provided selector \".sdsm-page\" matches an empty content in the web page at 'https://www.snap.com/terms/payment'"
     ]

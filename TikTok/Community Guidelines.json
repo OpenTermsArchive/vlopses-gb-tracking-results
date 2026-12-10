@@ -1,7 +1,7 @@
 {
   "status": "ok",
   "event": {
-    "date": "2026-12-05T01:51:11.234Z",
+    "date": "2026-12-10T14:02:18.399Z",
     "serviceName": "TikTok",
     "sourceDocuments": [
       {
@@ -16,7 +16,7 @@
         ],
         "executeClientScripts": true,
         "mimeType": "text/html",
-        "snapshotId": "6ca6eed251a754805a14bb26fe9b573352cae8a8"
+        "snapshotId": "518a5a55269382cd2321aa4978ee51ef05c3eb21"
       },
       {
         "id": "community-guidelines-en-community-principles",
@@ -30,7 +30,7 @@
         ],
         "executeClientScripts": true,
         "mimeType": "text/html",
-        "snapshotId": "8a9d463c70f9db9a506ae1c22477353039d5eccf"
+        "snapshotId": "3731a08a188479b37b2bfa4a804b82d614e325a3"
       },
       {
         "id": "safety-en-policies-and-engagement-youth-safety",
@@ -44,7 +44,7 @@
         ],
         "executeClientScripts": true,
         "mimeType": "text/html",
-        "snapshotId": "059d5fdf48860217911beb8e0913c8fb61523312"
+        "snapshotId": "08a4335cc03443ff46fe8ffd5db444c11917577e"
       },
       {
         "id": "community-guidelines-en-safety-civility",
@@ -58,7 +58,7 @@
         ],
         "executeClientScripts": true,
         "mimeType": "text/html",
-        "snapshotId": "0eb2dfaf04a8a658f8f238a197a5611d0a9f3538"
+        "snapshotId": "a75d3de5e0e0b579ee39eb665bc3f516f39329fd"
       },
       {
         "id": "community-guidelines-en-mental-behavioral-health",
@@ -72,7 +72,7 @@
         ],
         "executeClientScripts": true,
         "mimeType": "text/html",
-        "snapshotId": "3857bb0b5129803dd5c71538ddbd82a195b4ae9b"
+        "snapshotId": "9fa8b58461e03eee341e62389f271f630101d3a4"
       },
       {
         "id": "community-guidelines-en-sensitive-mature-themes",
@@ -86,7 +86,7 @@
         ],
         "executeClientScripts": true,
         "mimeType": "text/html",
-        "snapshotId": "99900d23260550a327a4d275282da9933a99ddc8"
+        "snapshotId": "39505e8235b77a223b1cd3d43fd12053c9a95c20"
       },
       {
         "id": "community-guidelines-en-integrity-authenticity",
@@ -100,7 +100,7 @@
         ],
         "executeClientScripts": true,
         "mimeType": "text/html",
-        "snapshotId": "b60dcca0d7dae5999751a9ddfa0088adca609955"
+        "snapshotId": "80ce7ba23634c64c6cfab0c686b6b3eb807e798d"
       },
       {
         "id": "community-guidelines-en-regulated-commercial-activities",
@@ -114,7 +114,7 @@
         ],
         "executeClientScripts": true,
         "mimeType": "text/html",
-        "snapshotId": "cab797ddcb7dc12be8baa4830d0d32e4185c19b3"
+        "snapshotId": "b0857ed1e7337ad2b8e615f4c71439c20ff54676"
       },
       {
         "id": "community-guidelines-en-privacy-security",
@@ -128,7 +128,7 @@
         ],
         "executeClientScripts": true,
         "mimeType": "text/html",
-        "snapshotId": "5fb616a6577cb1c2f1b69a6be5b7e6fe6d6a27d4"
+        "snapshotId": "73e79487703fcddf33578fb75d88e1eb1cebcb52"
       },
       {
         "id": "safety-en-policies-and-engagement-fyf-standards",
@@ -142,7 +142,7 @@
         ],
         "executeClientScripts": true,
         "mimeType": "text/html",
-        "snapshotId": "9167b8aa44a302036fa6b00c73538cd513863334"
+        "snapshotId": "dd126607602d46997db46c31e3d7c80eb87fbe58"
       },
       {
         "id": "community-guidelines-en-accounts-features",
@@ -156,7 +156,7 @@
         ],
         "executeClientScripts": true,
         "mimeType": "text/html",
-        "snapshotId": "4f6254c6f4de650ed2f53637bfbd372684485069"
+        "snapshotId": "4d4e34bac3f00e3e5a50d6722360f7901f31230b"
       },
       {
         "id": "community-guidelines-en-enforcement",
@@ -170,8 +170,13 @@
         ],
         "executeClientScripts": true,
         "mimeType": "text/html",
-        "snapshotId": "59a36af0f5b7725dcbbda138823343156cfd2c3c"
+        "snapshotId": "446c0911754b5a3b3813d50c71c219a5559f9b47"
       }
-    ]
+    ],
+    "transientError": {
+      "reasons": [
+        "[fetch] Fetch failed: Received HTTP code 502 when trying to fetch 'https://www.tiktok.com/community-guidelines/en/sensitive-mature-themes/?cgversion=2025H2update'"
+      ]
+    }
   }
 }

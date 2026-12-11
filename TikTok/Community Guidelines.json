@@ -1,7 +1,7 @@
 {
   "status": "ok",
   "event": {
-    "date": "2026-12-10T14:02:18.399Z",
+    "date": "2026-12-11T01:49:13.677Z",
     "serviceName": "TikTok",
     "sourceDocuments": [
       {
@@ -58,7 +58,7 @@
         ],
         "executeClientScripts": true,
         "mimeType": "text/html",
-        "snapshotId": "a75d3de5e0e0b579ee39eb665bc3f516f39329fd"
+        "snapshotId": "c08269cdc2cfc9f80bbe71ed491ab97ccf136341"
       },
       {
         "id": "community-guidelines-en-mental-behavioral-health",
@@ -100,7 +100,7 @@
         ],
         "executeClientScripts": true,
         "mimeType": "text/html",
-        "snapshotId": "80ce7ba23634c64c6cfab0c686b6b3eb807e798d"
+        "snapshotId": "e0fcde5394f71433f1f08b639fda68aa7d4a00aa"
       },
       {
         "id": "community-guidelines-en-regulated-commercial-activities",
@@ -114,7 +114,7 @@
         ],
         "executeClientScripts": true,
         "mimeType": "text/html",
-        "snapshotId": "b0857ed1e7337ad2b8e615f4c71439c20ff54676"
+        "snapshotId": "eaaf552ba53b7060d6e25d209a0194daa7536ad6"
       },
       {
         "id": "community-guidelines-en-privacy-security",
@@ -172,11 +172,6 @@
         "mimeType": "text/html",
         "snapshotId": "446c0911754b5a3b3813d50c71c219a5559f9b47"
       }
-    ],
-    "transientError": {
-      "reasons": [
-        "[fetch] Fetch failed: Received HTTP code 502 when trying to fetch 'https://www.tiktok.com/community-guidelines/en/sensitive-mature-themes/?cgversion=2025H2update'"
-      ]
-    }
+    ]
   }
 }

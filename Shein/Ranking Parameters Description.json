@@ -1,7 +1,7 @@
 {
   "status": "ok",
   "event": {
-    "date": "2026-09-30T01:48:41.704Z",
+    "date": "2026-12-14T14:07:42.781Z",
     "serviceName": "Shein",
     "sourceDocuments": [
       {
@@ -10,8 +10,13 @@
         "select": "#j-new-article-bff",
         "executeClientScripts": true,
         "mimeType": "text/html",
-        "snapshotId": "815df671a498fcd16c9f0acb57beaae6d0ed2672"
+        "snapshotId": "cae872f12dcca9e485c715471fafb7e561bdd240"
       }
-    ]
+    ],
+    "transientError": {
+      "reasons": [
+        "[fetch] Fetch failed: Timed out after 30 seconds when trying to fetch 'https://www.shein.co.uk/ranking-policy-a-1979.html'"
+      ]
+    }
   }
 }

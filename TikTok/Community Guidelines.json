@@ -1,7 +1,7 @@
 {
   "status": "ok",
   "event": {
-    "date": "2026-12-14T02:08:59.790Z",
+    "date": "2026-12-14T13:50:54.876Z",
     "serviceName": "TikTok",
     "sourceDocuments": [
       {
@@ -16,7 +16,7 @@
         ],
         "executeClientScripts": true,
         "mimeType": "text/html",
-        "snapshotId": "8a81c945259782975bdad4dd4d160b29f5758e24"
+        "snapshotId": "054a6c93a766cd9b1c082f6e9225a7c00cf71424"
       },
       {
         "id": "community-guidelines-en-community-principles",
@@ -58,7 +58,7 @@
         ],
         "executeClientScripts": true,
         "mimeType": "text/html",
-        "snapshotId": "c08269cdc2cfc9f80bbe71ed491ab97ccf136341"
+        "snapshotId": "5ff1deef92d98a198d20f4cee07c03a68949f9d8"
       },
       {
         "id": "community-guidelines-en-mental-behavioral-health",
@@ -172,11 +172,6 @@
         "mimeType": "text/html",
         "snapshotId": "446c0911754b5a3b3813d50c71c219a5559f9b47"
       }
-    ],
-    "transientError": {
-      "reasons": [
-        "[fetch] Fetch failed: Received HTTP code 502 when trying to fetch 'https://www.tiktok.com/community-guidelines/en/safety-civility/?cgversion=2025H2update'"
-      ]
-    }
+    ]
   }
 }

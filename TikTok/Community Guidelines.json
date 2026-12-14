@@ -1,7 +1,7 @@
 {
   "status": "ok",
   "event": {
-    "date": "2026-12-11T01:49:13.677Z",
+    "date": "2026-12-14T02:08:59.790Z",
     "serviceName": "TikTok",
     "sourceDocuments": [
       {
@@ -16,7 +16,7 @@
         ],
         "executeClientScripts": true,
         "mimeType": "text/html",
-        "snapshotId": "518a5a55269382cd2321aa4978ee51ef05c3eb21"
+        "snapshotId": "8a81c945259782975bdad4dd4d160b29f5758e24"
       },
       {
         "id": "community-guidelines-en-community-principles",
@@ -30,7 +30,7 @@
         ],
         "executeClientScripts": true,
         "mimeType": "text/html",
-        "snapshotId": "3731a08a188479b37b2bfa4a804b82d614e325a3"
+        "snapshotId": "15d48a7a5e18a0795b77333e56556d25a3b92e60"
       },
       {
         "id": "safety-en-policies-and-engagement-youth-safety",
@@ -86,7 +86,7 @@
         ],
         "executeClientScripts": true,
         "mimeType": "text/html",
-        "snapshotId": "39505e8235b77a223b1cd3d43fd12053c9a95c20"
+        "snapshotId": "df516944914f4d491368235764036aabd6600e53"
       },
       {
         "id": "community-guidelines-en-integrity-authenticity",
@@ -128,7 +128,7 @@
         ],
         "executeClientScripts": true,
         "mimeType": "text/html",
-        "snapshotId": "73e79487703fcddf33578fb75d88e1eb1cebcb52"
+        "snapshotId": "daec24d0010977e3116c6188dc5534c6c2b6fbf8"
       },
       {
         "id": "safety-en-policies-and-engagement-fyf-standards",
@@ -172,6 +172,11 @@
         "mimeType": "text/html",
         "snapshotId": "446c0911754b5a3b3813d50c71c219a5559f9b47"
       }
-    ]
+    ],
+    "transientError": {
+      "reasons": [
+        "[fetch] Fetch failed: Received HTTP code 502 when trying to fetch 'https://www.tiktok.com/community-guidelines/en/safety-civility/?cgversion=2025H2update'"
+      ]
+    }
   }
 }

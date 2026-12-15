@@ -1,7 +1,7 @@
 {
   "status": "failed",
   "event": {
-    "date": "2026-12-14T12:47:10.623Z",
+    "date": "2026-12-15T02:01:05.792Z",
     "serviceName": "Bing",
     "sourceDocuments": [
       {
@@ -18,7 +18,7 @@
         ],
         "executeClientScripts": true,
         "mimeType": "text/html",
-        "snapshotId": "213bc8057f52529c8131751f16516d2ac24fafc7"
+        "snapshotId": "632e405e11042a2f27b2ca0e49863f158c9adc73"
       },
       {
         "id": "en-gb-microsoft-copilot-for-individuals-termsofuse",
@@ -30,8 +30,8 @@
           "a.copilot_brand"
         ],
         "executeClientScripts": true,
-        "mimeType": "text/html",
-        "snapshotId": "76ed2b4d08821c22d1c3824cb18de9277209b288"
+        "mimeType": null,
+        "snapshotId": null
       },
       {
         "id": "",
@@ -44,7 +44,7 @@
         ],
         "executeClientScripts": true,
         "mimeType": "text/html",
-        "snapshotId": "0025a4488b92ad426815b24b8deb77f59aaf40ce"
+        "snapshotId": "19ad3b53ef428a2247468feb078bc1abaa43f264"
       },
       {
         "id": "en-gb-legal-terms-of-use",
@@ -59,7 +59,7 @@
         ],
         "executeClientScripts": true,
         "mimeType": "text/html",
-        "snapshotId": "c2f698ca03284320215c7beac5e8b31bc7e2d41c"
+        "snapshotId": "7eed20c02d72e560bb89105a9e0b8d5994176d3c"
       },
       {
         "id": "terms-EndUserTerms",
@@ -76,11 +76,11 @@
         ],
         "executeClientScripts": true,
         "mimeType": "text/html",
-        "snapshotId": "26cf37c5e885312dfec3673656f6c09beb29fcd9"
+        "snapshotId": null
       }
     ],
     "reasons": [
-      "[extraction] Extract failed: The provided selector \"[\"#mainContent\"]\" has no match in the web page at 'https://www.microsoft.com/en-gb/microsoft-copilot/for-individuals/termsofuse'. This could be due to elements being removed before content selection if \"remove\" and \"select\" selectors match the same content."
+      "[fetch] Fetch failed: Timed out after 30 seconds when trying to fetch 'https://www.microsoft.com/en-gb/microsoft-copilot/for-individuals/termsofuse'"
     ]
   }
 }

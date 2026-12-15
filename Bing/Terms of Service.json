@@ -1,7 +1,7 @@
 {
   "status": "failed",
   "event": {
-    "date": "2026-12-15T02:01:05.792Z",
+    "date": "2026-12-15T12:46:50.253Z",
     "serviceName": "Bing",
     "sourceDocuments": [
       {
@@ -18,7 +18,7 @@
         ],
         "executeClientScripts": true,
         "mimeType": "text/html",
-        "snapshotId": "632e405e11042a2f27b2ca0e49863f158c9adc73"
+        "snapshotId": "828734eb225b1626f92730c16fd1047cbe2b0cbe"
       },
       {
         "id": "en-gb-microsoft-copilot-for-individuals-termsofuse",
@@ -30,8 +30,8 @@
           "a.copilot_brand"
         ],
         "executeClientScripts": true,
-        "mimeType": null,
-        "snapshotId": null
+        "mimeType": "text/html",
+        "snapshotId": "080813ac79d2c280602320f3327b8acab20e2516"
       },
       {
         "id": "",
@@ -44,7 +44,7 @@
         ],
         "executeClientScripts": true,
         "mimeType": "text/html",
-        "snapshotId": "19ad3b53ef428a2247468feb078bc1abaa43f264"
+        "snapshotId": "373c431e7c619a6aa0acef965ec39517f8cca55d"
       },
       {
         "id": "en-gb-legal-terms-of-use",
@@ -59,7 +59,7 @@
         ],
         "executeClientScripts": true,
         "mimeType": "text/html",
-        "snapshotId": "7eed20c02d72e560bb89105a9e0b8d5994176d3c"
+        "snapshotId": "2474b54d43f316b5769281a09ccfffba55e434e7"
       },
       {
         "id": "terms-EndUserTerms",
@@ -76,11 +76,11 @@
         ],
         "executeClientScripts": true,
         "mimeType": "text/html",
-        "snapshotId": null
+        "snapshotId": "26cf37c5e885312dfec3673656f6c09beb29fcd9"
       }
     ],
     "reasons": [
-      "[fetch] Fetch failed: Timed out after 30 seconds when trying to fetch 'https://www.microsoft.com/en-gb/microsoft-copilot/for-individuals/termsofuse'"
+      "[extraction] Extract failed: The provided selector \"[\"#mainContent\"]\" has no match in the web page at 'https://www.microsoft.com/en-gb/microsoft-copilot/for-individuals/termsofuse'. This could be due to elements being removed before content selection if \"remove\" and \"select\" selectors match the same content."
     ]
   }
 }

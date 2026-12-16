@@ -1,12 +1,12 @@
 {
-  "runId": "ota-run-cceb842c-bd2a-478c-a66d-a09d3e53d214",
+  "runId": "ota-run-9cd02378-0ed5-4f21-9632-e00248e25c11",
   "collectionId": "vlopses-gb",
   "schedule": "30 */12 * * *",
   "lastRun": {
-    "startDate": "2026-12-16T00:30:10.847Z",
-    "endDate": "2026-12-16T02:02:26.902Z",
+    "startDate": "2026-12-16T12:30:09.840Z",
+    "endDate": null,
     "engineVersion": "17.0.2",
-    "status": "completed"
+    "status": "in_progress"
   },
   "declarations": {
     "commit": "76314255bdf22752d72a9e0a2a7e2f10ad5847a2",
@@ -14,26 +14,16 @@
     "terms": 210
   },
   "tracked": {
-    "ok": 178,
-    "failed": 27
+    "ok": 0,
+    "failed": 0
   },
   "coverage": {
-    "processed": 205,
+    "processed": 0,
     "skipped": []
   },
   "transitions": {
-    "newFailures": [
-      {
-        "serviceId": "Instagram",
-        "termsType": "Copyright Claims Policy"
-      }
-    ],
-    "recoveries": [
-      {
-        "serviceId": "TikTok",
-        "termsType": "Copyright Claims Policy"
-      }
-    ],
+    "newFailures": [],
+    "recoveries": [],
     "reasonChanges": []
   },
   "transientErrors": 0

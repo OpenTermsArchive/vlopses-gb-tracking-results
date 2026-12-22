@@ -1,44 +1,30 @@
 {
-  "runId": "ota-run-1c3c5eb0-575c-4ca7-a1f1-b1a9dae41a85",
+  "runId": "ota-run-db170017-9d20-47ff-9e4b-f4df2a4dc690",
   "collectionId": "vlopses-gb",
   "schedule": "30 */12 * * *",
   "lastRun": {
-    "startDate": "2026-12-22T00:30:10.017Z",
-    "endDate": "2026-12-22T02:01:21.968Z",
+    "startDate": "2026-12-22T12:30:09.564Z",
+    "endDate": null,
     "engineVersion": "17.1.0",
-    "status": "completed"
+    "status": "in_progress"
   },
   "declarations": {
-    "commit": "5b624c8b762caa80890755e3040cd8a95cb4f844",
+    "commit": "362db16a505cbb22f9c13e68fdeb6b1ba58942d3",
     "services": 24,
     "terms": 210
   },
   "tracked": {
-    "ok": 176,
-    "failed": 29
+    "ok": 0,
+    "failed": 0
   },
   "coverage": {
-    "processed": 205,
+    "processed": 0,
     "skipped": []
   },
   "transitions": {
-    "newFailures": [
-      {
-        "serviceId": "Snapchat",
-        "termsType": "Law Enforcement Guidelines"
-      },
-      {
-        "serviceId": "Snapchat",
-        "termsType": "Data Processor Agreement"
-      }
-    ],
+    "newFailures": [],
     "recoveries": [],
-    "reasonChanges": [
-      {
-        "serviceId": "Bing",
-        "termsType": "Terms of Service"
-      }
-    ]
+    "reasonChanges": []
   },
   "transientErrors": 0
 }

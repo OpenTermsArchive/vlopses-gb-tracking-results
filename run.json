@@ -1,12 +1,12 @@
 {
-  "runId": "ota-run-a46e83e0-64cb-41d9-a59d-94a2f8358066",
+  "runId": "ota-run-8383fb54-983c-42b0-8674-c3063749c7b1",
   "collectionId": "vlopses-gb",
   "schedule": "30 */12 * * *",
   "lastRun": {
-    "startDate": "2026-12-23T00:30:10.070Z",
-    "endDate": "2026-12-23T01:58:46.674Z",
+    "startDate": "2026-12-23T12:30:09.958Z",
+    "endDate": null,
     "engineVersion": "18.0.0",
-    "status": "completed"
+    "status": "in_progress"
   },
   "declarations": {
     "commit": "93cac7a7348a2204c293bfd58b497243fe5a29ab",
@@ -14,32 +14,17 @@
     "terms": 210
   },
   "tracked": {
-    "ok": 176,
-    "failed": 29
+    "ok": 0,
+    "failed": 0
   },
   "coverage": {
-    "processed": 205,
+    "processed": 0,
     "skipped": []
   },
   "transitions": {
-    "newFailures": [
-      {
-        "serviceId": "Temu",
-        "termsType": "Community Guidelines"
-      }
-    ],
-    "recoveries": [
-      {
-        "serviceId": "Snapchat",
-        "termsType": "Law Enforcement Guidelines"
-      }
-    ],
-    "reasonChanges": [
-      {
-        "serviceId": "Bing",
-        "termsType": "Terms of Service"
-      }
-    ]
+    "newFailures": [],
+    "recoveries": [],
+    "reasonChanges": []
   },
   "transientErrors": 0
 }

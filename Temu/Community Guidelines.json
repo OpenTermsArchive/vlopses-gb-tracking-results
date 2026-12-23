@@ -1,7 +1,7 @@
 {
-  "status": "failed",
+  "status": "ok",
   "event": {
-    "date": "2026-12-23T01:41:52.285Z",
+    "date": "2026-12-23T13:43:11.817Z",
     "serviceName": "Temu",
     "sourceDocuments": [
       {
@@ -18,7 +18,7 @@
         ],
         "executeClientScripts": true,
         "mimeType": "text/html",
-        "snapshotId": "dd773a08fe6814a04e7dda579fc208efb49de380"
+        "snapshotId": "d75f815072840b7d78267a003a582399ca817756"
       },
       {
         "id": "community-guidelines",
@@ -34,11 +34,8 @@
         ],
         "executeClientScripts": true,
         "mimeType": "text/html",
-        "snapshotId": "10c18bcc347651cb3302e464d42f24b19c3b92c2"
+        "snapshotId": "8e5614e33d3d814b1f63caecd59caefcb4818dce"
       }
-    ],
-    "reasons": [
-      "[extraction] Extract failed: The provided selector \"[\".mainContent\"]\" has no match in the web page at 'https://www.temu.com/review_guidelines.html'. This could be due to elements being removed before content selection if \"remove\" and \"select\" selectors match the same content."
     ]
   }
 }

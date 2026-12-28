@@ -1,7 +1,7 @@
 {
-  "status": "failed",
+  "status": "ok",
   "event": {
-    "date": "2026-12-27T13:58:46.077Z",
+    "date": "2026-12-28T01:36:01.298Z",
     "serviceName": "LinkedIn",
     "sourceDocuments": [
       {
@@ -9,12 +9,9 @@
         "fetch": "https://www.linkedin.com/legal/l/api-terms-of-use",
         "select": "main",
         "executeClientScripts": true,
-        "mimeType": null,
-        "snapshotId": null
+        "mimeType": "text/html",
+        "snapshotId": "b0bb2badfb7dfa894d14b5b87110339321b6cfbe"
       }
-    ],
-    "reasons": [
-      "[fetch] Fetch failed: Received HTTP code 403 when trying to fetch 'https://www.linkedin.com/legal/l/api-terms-of-use'"
     ]
   }
 }

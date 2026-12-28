@@ -1,7 +1,7 @@
 {
-  "status": "ok",
+  "status": "failed",
   "event": {
-    "date": "2026-11-10T01:23:01.331Z",
+    "date": "2026-12-28T13:18:29.878Z",
     "serviceName": "Google Shopping",
     "sourceDocuments": [
       {
@@ -14,7 +14,7 @@
           "script"
         ],
         "mimeType": "text/html",
-        "snapshotId": "0dd5761f4b4d961f2298abab8268032790be753b"
+        "snapshotId": "63f53391a18d19ce92f303c740c1fe8a3af76836"
       },
       {
         "id": "merchants-answer-7125797",
@@ -26,8 +26,8 @@
           ".scClientFeedbackInlineFeedbacklinkroot",
           "img"
         ],
-        "mimeType": "text/html",
-        "snapshotId": "1a5c4fc34c7cadce38a0095a2bdcb4e8a2bb0f88"
+        "mimeType": null,
+        "snapshotId": null
       },
       {
         "id": "technologies-ads",
@@ -36,7 +36,7 @@
           "#main-content"
         ],
         "mimeType": "text/html",
-        "snapshotId": "2e19d2e789203a55c952ea023114086dad4cf6ca"
+        "snapshotId": "723aaf60eca73ecc3b55dff0a3a033eb0a174dfb"
       },
       {
         "id": "pipa",
@@ -45,8 +45,11 @@
           "main"
         ],
         "mimeType": "text/html",
-        "snapshotId": "4aa79e62b14a17b3522d06a44aea2e8213bae991"
+        "snapshotId": "3ed4afcdd90494a662942abf969db5e4f758965b"
       }
+    ],
+    "reasons": [
+      "[fetch] Fetch failed: Received HTTP code 429 when trying to fetch 'https://support.google.com/merchants/answer/7125797'"
     ]
   }
 }

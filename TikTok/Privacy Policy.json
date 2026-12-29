@@ -1,33 +1,30 @@
 {
-  "status": "failed",
+  "status": "ok",
   "event": {
-    "date": "2026-12-29T01:43:03.075Z",
+    "date": "2026-12-29T13:46:40.923Z",
     "serviceName": "TikTok",
     "sourceDocuments": [
       {
         "id": "legal-page-eea-privacy-policy-en",
         "fetch": "https://www.tiktok.com/legal/page/eea/privacy-policy/en",
         "select": "#policy-card",
-        "mimeType": null,
-        "snapshotId": null
+        "mimeType": "text/html",
+        "snapshotId": "4d7c3aea6ea02dabef5f1a56141e47c386d86ce8"
       },
       {
         "id": "legal-page-global-privacy-policy-for-younger-users-en",
         "fetch": "https://www.tiktok.com/legal/page/global/privacy-policy-for-younger-users/en",
         "select": "#policy-card",
         "mimeType": "text/html",
-        "snapshotId": "585d15c0d0e895cdc534366a87ea072ccb478ee0"
+        "snapshotId": "6fa4bf7e37ba02d1deb2a11254cbc9808c59a0bd"
       },
       {
         "id": "legal-page-global-tiktok-ad-network-privacy-policy-en",
         "fetch": "https://www.tiktok.com/legal/page/global/tiktok-ad-network-privacy-policy/en",
         "select": "#policy-card",
         "mimeType": "text/html",
-        "snapshotId": "b9062dbf0bf326bcd041ec7063452e1a1d2c8496"
+        "snapshotId": "3e1cf3d405975f858515688556cf2cc31698e2e1"
       }
-    ],
-    "reasons": [
-      "[fetch] Fetch failed: Received an empty content when fetching 'https://www.tiktok.com/legal/page/eea/privacy-policy/en'"
     ]
   }
 }

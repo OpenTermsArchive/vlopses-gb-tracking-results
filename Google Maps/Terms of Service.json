@@ -1,7 +1,7 @@
 {
-  "status": "failed",
+  "status": "ok",
   "event": {
-    "date": "2026-12-28T13:15:50.839Z",
+    "date": "2026-12-29T13:16:13.726Z",
     "serviceName": "Google Maps",
     "sourceDocuments": [
       {
@@ -15,7 +15,7 @@
           "div[jscontroller=\"FqLSBc\"]"
         ],
         "mimeType": "text/html",
-        "snapshotId": "a92774dda166aba8445f4d94dcd747f902f8f393"
+        "snapshotId": "f6ba941e9fd0bf31b5e03cca5f2c81e6c664014e"
       },
       {
         "id": "help-terms_maps",
@@ -25,7 +25,7 @@
           "img"
         ],
         "mimeType": "text/html",
-        "snapshotId": "c660fa5a2ee76b6378194cfec3186354365ae0d6"
+        "snapshotId": "e12bc9c87ab4969ecba3fb1c368031e700510119"
       },
       {
         "id": "business-answer-9292476",
@@ -36,12 +36,9 @@
           "a[href^=\"/business/contact/\"]",
           "h2:contains(\"Related resources\")"
         ],
-        "mimeType": null,
-        "snapshotId": null
+        "mimeType": "text/html",
+        "snapshotId": "f992581ed241f61512c46cf32360e77b1df93f7a"
       }
-    ],
-    "reasons": [
-      "[fetch] Fetch failed: Received HTTP code 429 when trying to fetch 'https://support.google.com/business/answer/9292476'"
     ]
   }
 }

@@ -1,7 +1,7 @@
 {
-  "status": "failed",
+  "status": "ok",
   "event": {
-    "date": "2027-01-01T01:17:12.916Z",
+    "date": "2027-01-01T13:18:51.394Z",
     "serviceName": "Google Play",
     "sourceDocuments": [
       {
@@ -9,21 +9,17 @@
         "fetch": "https://support.google.com/googleplay/android-developer/answer/9898843?hl=en-IE",
         "select": ".article-container",
         "remove": ".example,.scClientFeedbackInlineFeedbacklinkroot",
-        "mimeType": null,
-        "snapshotId": null
+        "mimeType": "text/html",
+        "snapshotId": "0cf27147979d7790416a585749fc8f32287f24b3"
       },
       {
         "id": "googleplay-android-developer-answer-9859655",
         "fetch": "https://support.google.com/googleplay/android-developer/answer/9859655?hl=en-IE",
         "select": ".article-container",
         "remove": ".example,.scClientFeedbackInlineFeedbacklinkroot",
-        "mimeType": null,
-        "snapshotId": null
+        "mimeType": "text/html",
+        "snapshotId": "25f9a72c77ef141d872b48e9a5d0f77d7c281559"
       }
-    ],
-    "reasons": [
-      "[fetch] Fetch failed: Received HTTP code 429 when trying to fetch 'https://support.google.com/googleplay/android-developer/answer/9898843?hl=en-IE'",
-      "[fetch] Fetch failed: Received HTTP code 429 when trying to fetch 'https://support.google.com/googleplay/android-developer/answer/9859655?hl=en-IE'"
     ]
   }
 }

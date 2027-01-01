@@ -1,7 +1,7 @@
 {
   "status": "ok",
   "event": {
-    "date": "2026-12-29T13:49:55.136Z",
+    "date": "2027-01-01T01:59:08.481Z",
     "serviceName": "TikTok",
     "sourceDocuments": [
       {
@@ -16,7 +16,7 @@
         ],
         "executeClientScripts": true,
         "mimeType": "text/html",
-        "snapshotId": "17c656cbfa7a68ce4ea4148969a059e3b9e223b2"
+        "snapshotId": "8b93ff2dde01fb15a6df68a3b328c32409d9e026"
       },
       {
         "id": "community-guidelines-en-community-principles",
@@ -44,7 +44,7 @@
         ],
         "executeClientScripts": true,
         "mimeType": "text/html",
-        "snapshotId": "1ddc6dce4dbd2ecc1bbb1db94f5dc8dee2accae7"
+        "snapshotId": "9dac90027168783236932e50b3b28f089ef41a93"
       },
       {
         "id": "community-guidelines-en-safety-civility",
@@ -172,6 +172,11 @@
         "mimeType": "text/html",
         "snapshotId": "e997e21b53e5686950659d2230c3413c4e014c59"
       }
-    ]
+    ],
+    "transientError": {
+      "reasons": [
+        "[fetch] Fetch failed: Received HTTP code 502 when trying to fetch 'https://www.tiktok.com/safety/en/policies-and-engagement/youth-safety?cgversion=2025H2update'"
+      ]
+    }
   }
 }

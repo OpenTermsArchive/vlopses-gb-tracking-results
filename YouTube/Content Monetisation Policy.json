@@ -1,7 +1,7 @@
 {
-  "status": "failed",
+  "status": "ok",
   "event": {
-    "date": "2027-01-01T01:52:52.359Z",
+    "date": "2027-01-01T13:54:55.869Z",
     "serviceName": "YouTube",
     "sourceDocuments": [
       {
@@ -15,8 +15,8 @@
           ".inline-feedback__trackr",
           "img"
         ],
-        "mimeType": null,
-        "snapshotId": null
+        "mimeType": "text/html",
+        "snapshotId": "c6c75a56bd428a018ed6d8d8dd9a4ff6af930d3c"
       },
       {
         "id": "youtube-answer-12504220",
@@ -29,8 +29,8 @@
           ".inline-feedback__trackr",
           "img"
         ],
-        "mimeType": null,
-        "snapshotId": null
+        "mimeType": "text/html",
+        "snapshotId": "3526e5dd3a2affc09ac798d6ba7943f08efe35a2"
       },
       {
         "id": "youtube-answer-13195878",
@@ -43,8 +43,8 @@
           ".inline-feedback__trackr",
           "img"
         ],
-        "mimeType": null,
-        "snapshotId": null
+        "mimeType": "text/html",
+        "snapshotId": "ad8620ec22a360824d7faa661e0d023c50e65888"
       },
       {
         "id": "youtube-answer-15427201",
@@ -57,15 +57,9 @@
           ".inline-feedback__trackr",
           "img"
         ],
-        "mimeType": null,
-        "snapshotId": null
+        "mimeType": "text/html",
+        "snapshotId": "85a61fecf61c686450cff7dc53628e128ee372ce"
       }
-    ],
-    "reasons": [
-      "[fetch] Fetch failed: Received HTTP code 429 when trying to fetch 'https://support.google.com/youtube/answer/1311392'",
-      "[fetch] Fetch failed: Received HTTP code 429 when trying to fetch 'https://support.google.com/youtube/answer/12504220'",
-      "[fetch] Fetch failed: Received HTTP code 429 when trying to fetch 'https://support.google.com/youtube/answer/13195878'",
-      "[fetch] Fetch failed: Received HTTP code 429 when trying to fetch 'https://support.google.com/youtube/answer/15427201'"
     ]
   }
 }

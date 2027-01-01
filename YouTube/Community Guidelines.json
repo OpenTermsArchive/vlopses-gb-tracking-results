@@ -1,7 +1,7 @@
 {
-  "status": "failed",
+  "status": "ok",
   "event": {
-    "date": "2027-01-01T01:52:50.624Z",
+    "date": "2027-01-01T13:54:50.274Z",
     "serviceName": "YouTube",
     "sourceDocuments": [
       {
@@ -15,7 +15,7 @@
           ".mobile-only"
         ],
         "mimeType": "text/html",
-        "snapshotId": "e6d512beec52dbb8bbc575d97964f4075e0fbf2b"
+        "snapshotId": "a0e34eef0a5524ae156ff35636de8d3329a65488"
       },
       {
         "id": "youtube-answer-185111",
@@ -27,8 +27,8 @@
           ".inline-feedback__trackr",
           "img"
         ],
-        "mimeType": null,
-        "snapshotId": null
+        "mimeType": "text/html",
+        "snapshotId": "afa9ff49ebcb0d8e41bc7520551b251201de9efb"
       },
       {
         "id": "youtube-answer-9288567",
@@ -40,8 +40,8 @@
           ".inline-feedback__trackr",
           "img"
         ],
-        "mimeType": null,
-        "snapshotId": null
+        "mimeType": "text/html",
+        "snapshotId": "da357468860a578d434846815a6aa3a0e1865760"
       },
       {
         "id": "youtube-answer-2801973",
@@ -53,8 +53,8 @@
           ".inline-feedback__trackr",
           "img"
         ],
-        "mimeType": null,
-        "snapshotId": null
+        "mimeType": "text/html",
+        "snapshotId": "8df4d94436c2a1e4e3074e8397950fe14d165a7e"
       },
       {
         "id": "youtube-answer-2801947",
@@ -66,8 +66,8 @@
           ".inline-feedback__trackr",
           "img"
         ],
-        "mimeType": null,
-        "snapshotId": null
+        "mimeType": "text/html",
+        "snapshotId": "02666a829ac4efd290b4f11a9de23c2e1674e073"
       },
       {
         "id": "youtube-answer-9054257",
@@ -79,8 +79,8 @@
           ".inline-feedback__trackr",
           "img"
         ],
-        "mimeType": null,
-        "snapshotId": null
+        "mimeType": "text/html",
+        "snapshotId": "84aaf7c0766a4ac95c3130773c23b60a4e2bc199"
       },
       {
         "id": "youtube-answer-3399767",
@@ -92,8 +92,8 @@
           ".inline-feedback__trackr",
           "img"
         ],
-        "mimeType": null,
-        "snapshotId": null
+        "mimeType": "text/html",
+        "snapshotId": "74577aedceecbce56d0b557b0f5cd4458275497f"
       },
       {
         "id": "youtube-answer-9713446",
@@ -105,8 +105,8 @@
           ".inline-feedback__trackr",
           "img"
         ],
-        "mimeType": null,
-        "snapshotId": null
+        "mimeType": "text/html",
+        "snapshotId": "1659de449657539759e02486cf8265434578ac3e"
       },
       {
         "id": "youtube-answer-2801981",
@@ -118,8 +118,8 @@
           ".inline-feedback__trackr",
           "img"
         ],
-        "mimeType": null,
-        "snapshotId": null
+        "mimeType": "text/html",
+        "snapshotId": "e398bf21dd31d64bb5c73ea5ea008dfde02dae1a"
       },
       {
         "id": "youtube-answer-2802002",
@@ -131,8 +131,8 @@
           ".inline-feedback__trackr",
           "img"
         ],
-        "mimeType": null,
-        "snapshotId": null
+        "mimeType": "text/html",
+        "snapshotId": "f6a17a26dd1856aae2ec6dde5c266b123d8fbd70"
       },
       {
         "id": "youtube-answer-9229980",
@@ -144,8 +144,8 @@
           ".inline-feedback__trackr",
           "img"
         ],
-        "mimeType": null,
-        "snapshotId": null
+        "mimeType": "text/html",
+        "snapshotId": "8bd8af80d81c6820d8aee06d3b1e8e1c85f6f898"
       },
       {
         "id": "youtube-answer-2801999",
@@ -157,8 +157,8 @@
           ".inline-feedback__trackr",
           "img"
         ],
-        "mimeType": null,
-        "snapshotId": null
+        "mimeType": "text/html",
+        "snapshotId": "1124395a850d8dbfe2aa697c6adc89256462af7d"
       },
       {
         "id": "youtube-answer-2802245",
@@ -170,8 +170,8 @@
           ".inline-feedback__trackr",
           "img"
         ],
-        "mimeType": null,
-        "snapshotId": null
+        "mimeType": "text/html",
+        "snapshotId": "2b634f40a8c0ae4c46c70e13ff8fe96825a5d9d4"
       },
       {
         "id": "youtube-answer-10072685",
@@ -183,8 +183,8 @@
           ".inline-feedback__trackr",
           "img"
         ],
-        "mimeType": null,
-        "snapshotId": null
+        "mimeType": "text/html",
+        "snapshotId": "da8cd297d74a22c50905deca4f957626ee715330"
       },
       {
         "id": "youtube-answer-2801964",
@@ -196,8 +196,8 @@
           ".inline-feedback__trackr",
           "img"
         ],
-        "mimeType": null,
-        "snapshotId": null
+        "mimeType": "text/html",
+        "snapshotId": "bc95528dcf108eeff5894a19df8a0349a11ba464"
       },
       {
         "id": "youtube-answer-2802008",
@@ -209,8 +209,8 @@
           ".inline-feedback__trackr",
           "img"
         ],
-        "mimeType": null,
-        "snapshotId": null
+        "mimeType": "text/html",
+        "snapshotId": "52daa8b14d65f3bdfe58c3b8c1fed266ba6044d3"
       },
       {
         "id": "youtube-answer-9229472",
@@ -222,8 +222,8 @@
           ".inline-feedback__trackr",
           "img"
         ],
-        "mimeType": null,
-        "snapshotId": null
+        "mimeType": "text/html",
+        "snapshotId": "0fc12db9005a86dc1e24c9f096d351ce28d96ec6"
       },
       {
         "id": "youtube-answer-2801939",
@@ -235,8 +235,8 @@
           ".inline-feedback__trackr",
           "img"
         ],
-        "mimeType": null,
-        "snapshotId": null
+        "mimeType": "text/html",
+        "snapshotId": "0ebd16bc163a02012227f4f37d41cf7af7c6cae7"
       },
       {
         "id": "youtube-answer-2802268",
@@ -248,8 +248,8 @@
           ".inline-feedback__trackr",
           "img"
         ],
-        "mimeType": null,
-        "snapshotId": null
+        "mimeType": "text/html",
+        "snapshotId": "2235f56c7c9e324ec9d0bfb725a7e5be9e37a118"
       },
       {
         "id": "youtube-answer-9229611",
@@ -261,8 +261,8 @@
           ".inline-feedback__trackr",
           "img"
         ],
-        "mimeType": null,
-        "snapshotId": null
+        "mimeType": "text/html",
+        "snapshotId": "646062dc99b479b0b14a3323e96c394dfcb83b89"
       },
       {
         "id": "youtube-answer-7667605",
@@ -274,8 +274,8 @@
           ".inline-feedback__trackr",
           "img"
         ],
-        "mimeType": null,
-        "snapshotId": null
+        "mimeType": "text/html",
+        "snapshotId": "041b116c3473e53d9c9b211aba610556b5036b14"
       },
       {
         "id": "youtube-answer-10834785",
@@ -287,8 +287,8 @@
           ".inline-feedback__trackr",
           "img"
         ],
-        "mimeType": null,
-        "snapshotId": null
+        "mimeType": "text/html",
+        "snapshotId": "7c9fab1ddda5a421de32db28cdb0193daeb32d90"
       },
       {
         "id": "youtube-answer-10835034",
@@ -300,8 +300,8 @@
           ".inline-feedback__trackr",
           "img"
         ],
-        "mimeType": null,
-        "snapshotId": null
+        "mimeType": "text/html",
+        "snapshotId": "9c55bd343f40e799dbe304e3eb58abcd267137a5"
       },
       {
         "id": "youtube-answer-13813322",
@@ -313,8 +313,8 @@
           ".inline-feedback__trackr",
           "img"
         ],
-        "mimeType": null,
-        "snapshotId": null
+        "mimeType": "text/html",
+        "snapshotId": "a8a15fe5ee3ebede254f77369821b3da803a8b68"
       },
       {
         "id": "youtube-answer-6345162",
@@ -326,35 +326,9 @@
           ".inline-feedback__trackr",
           "img"
         ],
-        "mimeType": null,
-        "snapshotId": null
+        "mimeType": "text/html",
+        "snapshotId": "1f294934be0d5134375dce9f1d960235442fa495"
       }
-    ],
-    "reasons": [
-      "[fetch] Fetch failed: Received HTTP code 429 when trying to fetch 'https://support.google.com/youtube/answer/185111'",
-      "[fetch] Fetch failed: Received HTTP code 429 when trying to fetch 'https://support.google.com/youtube/answer/9288567'",
-      "[fetch] Fetch failed: Received HTTP code 429 when trying to fetch 'https://support.google.com/youtube/answer/2801973'",
-      "[fetch] Fetch failed: Received HTTP code 429 when trying to fetch 'https://support.google.com/youtube/answer/2801947'",
-      "[fetch] Fetch failed: Received HTTP code 429 when trying to fetch 'https://support.google.com/youtube/answer/9054257'",
-      "[fetch] Fetch failed: Received HTTP code 429 when trying to fetch 'https://support.google.com/youtube/answer/3399767'",
-      "[fetch] Fetch failed: Received HTTP code 429 when trying to fetch 'https://support.google.com/youtube/answer/9713446'",
-      "[fetch] Fetch failed: Received HTTP code 429 when trying to fetch 'https://support.google.com/youtube/answer/2801981'",
-      "[fetch] Fetch failed: Received HTTP code 429 when trying to fetch 'https://support.google.com/youtube/answer/2802002'",
-      "[fetch] Fetch failed: Received HTTP code 429 when trying to fetch 'https://support.google.com/youtube/answer/9229980'",
-      "[fetch] Fetch failed: Received HTTP code 429 when trying to fetch 'https://support.google.com/youtube/answer/2801999'",
-      "[fetch] Fetch failed: Received HTTP code 429 when trying to fetch 'https://support.google.com/youtube/answer/2802245'",
-      "[fetch] Fetch failed: Received HTTP code 429 when trying to fetch 'https://support.google.com/youtube/answer/10072685'",
-      "[fetch] Fetch failed: Received HTTP code 429 when trying to fetch 'https://support.google.com/youtube/answer/2801964'",
-      "[fetch] Fetch failed: Received HTTP code 429 when trying to fetch 'https://support.google.com/youtube/answer/2802008'",
-      "[fetch] Fetch failed: Received HTTP code 429 when trying to fetch 'https://support.google.com/youtube/answer/9229472'",
-      "[fetch] Fetch failed: Received HTTP code 429 when trying to fetch 'https://support.google.com/youtube/answer/2801939'",
-      "[fetch] Fetch failed: Received HTTP code 429 when trying to fetch 'https://support.google.com/youtube/answer/2802268'",
-      "[fetch] Fetch failed: Received HTTP code 429 when trying to fetch 'https://support.google.com/youtube/answer/9229611'",
-      "[fetch] Fetch failed: Received HTTP code 429 when trying to fetch 'https://support.google.com/youtube/answer/7667605'",
-      "[fetch] Fetch failed: Received HTTP code 429 when trying to fetch 'https://support.google.com/youtube/answer/10834785'",
-      "[fetch] Fetch failed: Received HTTP code 429 when trying to fetch 'https://support.google.com/youtube/answer/10835034'",
-      "[fetch] Fetch failed: Received HTTP code 429 when trying to fetch 'https://support.google.com/youtube/answer/13813322'",
-      "[fetch] Fetch failed: Received HTTP code 429 when trying to fetch 'https://support.google.com/youtube/answer/6345162'"
     ]
   }
 }

@@ -1,12 +1,12 @@
 {
-  "runId": "ota-run-c4ceecbc-6a8f-4cbb-9107-3aded0159c3c",
+  "runId": "ota-run-cd843fb3-239c-4ba0-a333-edd54276894b",
   "collectionId": "vlopses-gb",
   "schedule": "30 */12 * * *",
   "lastRun": {
-    "startDate": "2027-01-01T00:30:10.522Z",
-    "endDate": "2027-01-01T02:01:00.927Z",
+    "startDate": "2027-01-01T12:30:09.640Z",
+    "endDate": null,
     "engineVersion": "18.0.0",
-    "status": "completed"
+    "status": "in_progress"
   },
   "declarations": {
     "commit": "93cac7a7348a2204c293bfd58b497243fe5a29ab",
@@ -14,84 +14,17 @@
     "terms": 210
   },
   "tracked": {
-    "ok": 165,
-    "failed": 42
+    "ok": 0,
+    "failed": 0
   },
   "coverage": {
-    "processed": 207,
+    "processed": 0,
     "skipped": []
   },
   "transitions": {
-    "newFailures": [
-      {
-        "serviceId": "Google Maps",
-        "termsType": "Terms of Service"
-      },
-      {
-        "serviceId": "Google Maps",
-        "termsType": "Complaints Policy"
-      },
-      {
-        "serviceId": "Google Play",
-        "termsType": "Terms of Service"
-      },
-      {
-        "serviceId": "Google Play",
-        "termsType": "Copyright Claims Policy"
-      },
-      {
-        "serviceId": "Google Play",
-        "termsType": "Community Guidelines"
-      },
-      {
-        "serviceId": "Google Play",
-        "termsType": "Privacy Policy"
-      },
-      {
-        "serviceId": "Google Play",
-        "termsType": "Quality Guidelines"
-      },
-      {
-        "serviceId": "Google Shopping",
-        "termsType": "Marketplace Sellers Conditions"
-      },
-      {
-        "serviceId": "Google Shopping",
-        "termsType": "Privacy Policy"
-      },
-      {
-        "serviceId": "YouTube",
-        "termsType": "Copyright Claims Policy"
-      },
-      {
-        "serviceId": "YouTube",
-        "termsType": "Community Guidelines"
-      },
-      {
-        "serviceId": "YouTube",
-        "termsType": "Content Monetisation Policy"
-      },
-      {
-        "serviceId": "YouTube",
-        "termsType": "Complaints Policy"
-      }
-    ],
-    "recoveries": [
-      {
-        "serviceId": "Snapchat",
-        "termsType": "Commercial Terms"
-      }
-    ],
-    "reasonChanges": [
-      {
-        "serviceId": "Google Play",
-        "termsType": "Developer Terms"
-      },
-      {
-        "serviceId": "Bing",
-        "termsType": "Terms of Service"
-      }
-    ]
+    "newFailures": [],
+    "recoveries": [],
+    "reasonChanges": []
   },
-  "transientErrors": 1
+  "transientErrors": 0
 }

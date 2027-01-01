@@ -1,7 +1,7 @@
 {
-  "status": "failed",
+  "status": "ok",
   "event": {
-    "date": "2027-01-01T01:17:25.639Z",
+    "date": "2027-01-01T13:19:53.770Z",
     "serviceName": "Google Shopping",
     "sourceDocuments": [
       {
@@ -15,8 +15,8 @@
           "img",
           ".ytp-cued-thumbnail-overlay-image"
         ],
-        "mimeType": null,
-        "snapshotId": null
+        "mimeType": "text/html",
+        "snapshotId": "bc29a897b689eb71cdc8c5bcac3640288f350929"
       },
       {
         "id": "merchants-answer-12073010",
@@ -29,8 +29,8 @@
           "img",
           ".ytp-cued-thumbnail-overlay-image"
         ],
-        "mimeType": null,
-        "snapshotId": null
+        "mimeType": "text/html",
+        "snapshotId": "81c358570ed1acffe71969a315a2806cf5f5fa63"
       },
       {
         "id": "merchants-answer-12078092",
@@ -43,8 +43,8 @@
           "img",
           ".ytp-cued-thumbnail-overlay-image"
         ],
-        "mimeType": null,
-        "snapshotId": null
+        "mimeType": "text/html",
+        "snapshotId": "2facefcaadfee393bdfdbf9be7ca8d6d7e3f8442"
       },
       {
         "id": "merchants-answer-12079605",
@@ -57,8 +57,8 @@
           "img",
           ".ytp-cued-thumbnail-overlay-image"
         ],
-        "mimeType": null,
-        "snapshotId": null
+        "mimeType": "text/html",
+        "snapshotId": "a426c93e1d09dadfbeb3d1821844584aefc41117"
       },
       {
         "id": "merchants-answer-12076889",
@@ -71,8 +71,8 @@
           "img",
           ".ytp-cued-thumbnail-overlay-image"
         ],
-        "mimeType": null,
-        "snapshotId": null
+        "mimeType": "text/html",
+        "snapshotId": "0e1ca5b35a58d2f569c0d7e702516a3819c26231"
       },
       {
         "id": "merchants-answer-12079602",
@@ -85,8 +85,8 @@
           "img",
           ".ytp-cued-thumbnail-overlay-image"
         ],
-        "mimeType": null,
-        "snapshotId": null
+        "mimeType": "text/html",
+        "snapshotId": "522d49af677bdd7102c823da4d20f6d54b33d113"
       },
       {
         "id": "merchants-answer-12077694",
@@ -99,8 +99,8 @@
           "img",
           ".ytp-cued-thumbnail-overlay-image"
         ],
-        "mimeType": null,
-        "snapshotId": null
+        "mimeType": "text/html",
+        "snapshotId": "c40163d2e3ff3615c7b2797f76e8af16eb29bef0"
       },
       {
         "id": "merchants-answer-12076987",
@@ -113,8 +113,8 @@
           "img",
           ".ytp-cued-thumbnail-overlay-image"
         ],
-        "mimeType": null,
-        "snapshotId": null
+        "mimeType": "text/html",
+        "snapshotId": "9462f35137f9a4d75f27ab71a81143fc239590e9"
       },
       {
         "id": "merchants-answer-12077185",
@@ -127,8 +127,8 @@
           "img",
           ".ytp-cued-thumbnail-overlay-image"
         ],
-        "mimeType": null,
-        "snapshotId": null
+        "mimeType": "text/html",
+        "snapshotId": "a5b60987d550c244af8ecd9e238a87e35ee642f8"
       },
       {
         "id": "merchants-answer-12079606",
@@ -141,8 +141,8 @@
           "img",
           ".ytp-cued-thumbnail-overlay-image"
         ],
-        "mimeType": null,
-        "snapshotId": null
+        "mimeType": "text/html",
+        "snapshotId": "79d9cf5e4b63ae2cbd8da20a1ca03dc3d4a305ab"
       },
       {
         "id": "merchants-answer-12077589",
@@ -155,8 +155,8 @@
           "img",
           ".ytp-cued-thumbnail-overlay-image"
         ],
-        "mimeType": null,
-        "snapshotId": null
+        "mimeType": "text/html",
+        "snapshotId": "b6719b0bb2cb4523b7acd350a9d8f0768e40b22e"
       },
       {
         "id": "merchants-answer-12078091",
@@ -169,8 +169,8 @@
           "img",
           ".ytp-cued-thumbnail-overlay-image"
         ],
-        "mimeType": null,
-        "snapshotId": null
+        "mimeType": "text/html",
+        "snapshotId": "fac334db5921a19bd1ed9406bf6a3916fd99c2f9"
       },
       {
         "id": "merchants-answer-12078695",
@@ -183,8 +183,8 @@
           "img",
           ".ytp-cued-thumbnail-overlay-image"
         ],
-        "mimeType": null,
-        "snapshotId": null
+        "mimeType": "text/html",
+        "snapshotId": "912db0b701afd45d97466ded2e9271a5013fc84a"
       },
       {
         "id": "merchants-answer-12079603",
@@ -197,8 +197,8 @@
           "img",
           ".ytp-cued-thumbnail-overlay-image"
         ],
-        "mimeType": null,
-        "snapshotId": null
+        "mimeType": "text/html",
+        "snapshotId": "900839d81d2e07d8f3ad2483fce7e7d4e399fdef"
       },
       {
         "id": "merchants-answer-12079201",
@@ -211,8 +211,8 @@
           "img",
           ".ytp-cued-thumbnail-overlay-image"
         ],
-        "mimeType": null,
-        "snapshotId": null
+        "mimeType": "text/html",
+        "snapshotId": "80015a8a5b98013fce6bbd90ee6e8e1f45810bd7"
       },
       {
         "id": "merchants-answer-13389785",
@@ -225,8 +225,8 @@
           "img",
           ".ytp-cued-thumbnail-overlay-image"
         ],
-        "mimeType": null,
-        "snapshotId": null
+        "mimeType": "text/html",
+        "snapshotId": "734d9bfdb35e6b0677a61f1c10d4d4ecd97b1687"
       },
       {
         "id": "merchants-answer-2877565",
@@ -239,8 +239,8 @@
           "img",
           ".ytp-cued-thumbnail-overlay-image"
         ],
-        "mimeType": null,
-        "snapshotId": null
+        "mimeType": "text/html",
+        "snapshotId": "8f031dd86122be6d7bb74bc377c529be972183db"
       },
       {
         "id": "merchants-answer-3271956",
@@ -253,8 +253,8 @@
           "img",
           ".ytp-cued-thumbnail-overlay-image"
         ],
-        "mimeType": null,
-        "snapshotId": null
+        "mimeType": "text/html",
+        "snapshotId": "eef8165f299c463b6ba00200bd132be0be94e4f6"
       },
       {
         "id": "merchants-answer-7125796",
@@ -267,8 +267,8 @@
           "img",
           ".ytp-cued-thumbnail-overlay-image"
         ],
-        "mimeType": null,
-        "snapshotId": null
+        "mimeType": "text/html",
+        "snapshotId": "21ed6fdaf5f3c914b8fbc2860b4c5a27075bcd8c"
       },
       {
         "id": "shopping-customerreviews-static-tos-gb-1_01_tos",
@@ -280,7 +280,7 @@
           "script"
         ],
         "mimeType": "text/html",
-        "snapshotId": null
+        "snapshotId": "b12269e60d92a804463b735d12722b8af9e99c43"
       },
       {
         "id": "merchants-answer-14629803",
@@ -293,8 +293,8 @@
           "img",
           ".ytp-cued-thumbnail-overlay-image"
         ],
-        "mimeType": null,
-        "snapshotId": null
+        "mimeType": "text/html",
+        "snapshotId": "67c964bf158d859e6251916a790fb5f6532f34d9"
       },
       {
         "id": "merchants-answer-7126006",
@@ -307,8 +307,8 @@
           "img",
           ".ytp-cued-thumbnail-overlay-image"
         ],
-        "mimeType": null,
-        "snapshotId": null
+        "mimeType": "text/html",
+        "snapshotId": "01a57289691aa1627b6885a7181f8a23e9010e93"
       },
       {
         "id": "merchants-answer-7126007",
@@ -321,8 +321,8 @@
           "img",
           ".ytp-cued-thumbnail-overlay-image"
         ],
-        "mimeType": null,
-        "snapshotId": null
+        "mimeType": "text/html",
+        "snapshotId": "6b5df8f0dabb6520044c687c3b9225f3529a458a"
       },
       {
         "id": "merchants-answer-7125798",
@@ -335,8 +335,8 @@
           "img",
           ".ytp-cued-thumbnail-overlay-image"
         ],
-        "mimeType": null,
-        "snapshotId": null
+        "mimeType": "text/html",
+        "snapshotId": "ddecc4e49fe3b3897a225fd380850f817ac9073b"
       },
       {
         "id": "merchants-answer-6098512",
@@ -349,8 +349,8 @@
           "img",
           ".ytp-cued-thumbnail-overlay-image"
         ],
-        "mimeType": null,
-        "snapshotId": null
+        "mimeType": "text/html",
+        "snapshotId": "4c0b815909b0978963b42c9e9ff48c94cd6aa36e"
       },
       {
         "id": "merchants-answer-11544533",
@@ -363,8 +363,8 @@
           "img",
           ".ytp-cued-thumbnail-overlay-image"
         ],
-        "mimeType": null,
-        "snapshotId": null
+        "mimeType": "text/html",
+        "snapshotId": "ce365779c2da7a6f6e5f8a4cda92ab37fbc1d66d"
       },
       {
         "id": "merchants-answer-13425252",
@@ -377,8 +377,8 @@
           "img",
           ".ytp-cued-thumbnail-overlay-image"
         ],
-        "mimeType": null,
-        "snapshotId": null
+        "mimeType": "text/html",
+        "snapshotId": "6de556267ed4b19e840e464835f25148cd7bfc66"
       },
       {
         "id": "merchants-answer-143465",
@@ -391,8 +391,8 @@
           "img",
           ".ytp-cued-thumbnail-overlay-image"
         ],
-        "mimeType": null,
-        "snapshotId": null
+        "mimeType": "text/html",
+        "snapshotId": "a3d3a045fe1a743b49f50d199d01979318c75014"
       },
       {
         "id": "adspolicy-answer-7187501",
@@ -405,8 +405,8 @@
           "img",
           ".ytp-cued-thumbnail-overlay-image"
         ],
-        "mimeType": null,
-        "snapshotId": null
+        "mimeType": "text/html",
+        "snapshotId": "14b030334eb2bfbd651397effc5d99d2186b6f53"
       },
       {
         "id": "adspolicy-answer-143465",
@@ -419,8 +419,8 @@
           "img",
           ".ytp-cued-thumbnail-overlay-image"
         ],
-        "mimeType": null,
-        "snapshotId": null
+        "mimeType": "text/html",
+        "snapshotId": "4b029dce0c03d173996bc1692edeef5132bd1195"
       },
       {
         "id": "adspolicy-answer-9841640",
@@ -433,8 +433,8 @@
           "img",
           ".ytp-cued-thumbnail-overlay-image"
         ],
-        "mimeType": null,
-        "snapshotId": null
+        "mimeType": "text/html",
+        "snapshotId": "797182d104a9659843ef76deb63ea0441ba7321b"
       },
       {
         "id": "adspolicy-answer-10922738",
@@ -447,8 +447,8 @@
           "img",
           ".ytp-cued-thumbnail-overlay-image"
         ],
-        "mimeType": null,
-        "snapshotId": null
+        "mimeType": "text/html",
+        "snapshotId": "b8e391c2988a7dd68798eebd9b6f3c2bea290e25"
       },
       {
         "id": "adspolicy-answer-6299717",
@@ -461,8 +461,8 @@
           "img",
           ".ytp-cued-thumbnail-overlay-image"
         ],
-        "mimeType": null,
-        "snapshotId": null
+        "mimeType": "text/html",
+        "snapshotId": "01b96e9822d56eac03ba0625e4d05d90b347bb41"
       },
       {
         "id": "google-ads-answer-9127662",
@@ -475,8 +475,8 @@
           "img",
           ".ytp-cued-thumbnail-overlay-image"
         ],
-        "mimeType": null,
-        "snapshotId": null
+        "mimeType": "text/html",
+        "snapshotId": "fba20bb0900e6b057eaa98feffd871301e13b963"
       },
       {
         "id": "adspolicy-answer-6023676",
@@ -489,45 +489,9 @@
           "img",
           ".ytp-cued-thumbnail-overlay-image"
         ],
-        "mimeType": null,
-        "snapshotId": null
+        "mimeType": "text/html",
+        "snapshotId": "4c50fa99a271c148e7d928d5a7ceb6f9b8b8fae6"
       }
-    ],
-    "reasons": [
-      "[fetch] Fetch failed: Received HTTP code 429 when trying to fetch 'https://support.google.com/merchants/answer/6149970?hl=en'",
-      "[fetch] Fetch failed: Received HTTP code 429 when trying to fetch 'https://support.google.com/merchants/answer/12073010?hl=en'",
-      "[fetch] Fetch failed: Received HTTP code 429 when trying to fetch 'https://support.google.com/merchants/answer/12078092'",
-      "[fetch] Fetch failed: Received HTTP code 429 when trying to fetch 'https://support.google.com/merchants/answer/12079605'",
-      "[fetch] Fetch failed: Received HTTP code 429 when trying to fetch 'https://support.google.com/merchants/answer/12076889'",
-      "[fetch] Fetch failed: Received HTTP code 429 when trying to fetch 'https://support.google.com/merchants/answer/12079602'",
-      "[fetch] Fetch failed: Received HTTP code 429 when trying to fetch 'https://support.google.com/merchants/answer/12077694'",
-      "[fetch] Fetch failed: Received HTTP code 429 when trying to fetch 'https://support.google.com/merchants/answer/12076987'",
-      "[fetch] Fetch failed: Received HTTP code 429 when trying to fetch 'https://support.google.com/merchants/answer/12077185'",
-      "[fetch] Fetch failed: Received HTTP code 429 when trying to fetch 'https://support.google.com/merchants/answer/12079606'",
-      "[fetch] Fetch failed: Received HTTP code 429 when trying to fetch 'https://support.google.com/merchants/answer/12077589'",
-      "[fetch] Fetch failed: Received HTTP code 429 when trying to fetch 'https://support.google.com/merchants/answer/12078091'",
-      "[fetch] Fetch failed: Received HTTP code 429 when trying to fetch 'https://support.google.com/merchants/answer/12078695'",
-      "[fetch] Fetch failed: Received HTTP code 429 when trying to fetch 'https://support.google.com/merchants/answer/12079603'",
-      "[fetch] Fetch failed: Received HTTP code 429 when trying to fetch 'https://support.google.com/merchants/answer/12079201'",
-      "[fetch] Fetch failed: Received HTTP code 429 when trying to fetch 'https://support.google.com/merchants/answer/13389785'",
-      "[fetch] Fetch failed: Received HTTP code 429 when trying to fetch 'https://support.google.com/merchants/answer/2877565'",
-      "[fetch] Fetch failed: Received HTTP code 429 when trying to fetch 'https://support.google.com/merchants/answer/3271956'",
-      "[fetch] Fetch failed: Received HTTP code 429 when trying to fetch 'https://support.google.com/merchants/answer/7125796'",
-      "[fetch] Fetch failed: Received HTTP code 429 when trying to fetch 'https://support.google.com/merchants/answer/14629803'",
-      "[fetch] Fetch failed: Received HTTP code 429 when trying to fetch 'https://support.google.com/merchants/answer/7126006'",
-      "[fetch] Fetch failed: Received HTTP code 429 when trying to fetch 'https://support.google.com/merchants/answer/7126007'",
-      "[fetch] Fetch failed: Received HTTP code 429 when trying to fetch 'https://support.google.com/merchants/answer/7125798'",
-      "[fetch] Fetch failed: Received HTTP code 429 when trying to fetch 'https://support.google.com/merchants/answer/6098512'",
-      "[fetch] Fetch failed: Received HTTP code 429 when trying to fetch 'https://support.google.com/merchants/answer/11544533'",
-      "[fetch] Fetch failed: Received HTTP code 429 when trying to fetch 'https://support.google.com/merchants/answer/13425252'",
-      "[fetch] Fetch failed: Received HTTP code 429 when trying to fetch 'https://support.google.com/merchants/answer/143465'",
-      "[fetch] Fetch failed: Received HTTP code 429 when trying to fetch 'https://support.google.com/adspolicy/answer/7187501'",
-      "[fetch] Fetch failed: Received HTTP code 429 when trying to fetch 'https://support.google.com/adspolicy/answer/143465'",
-      "[fetch] Fetch failed: Received HTTP code 429 when trying to fetch 'https://support.google.com/adspolicy/answer/9841640'",
-      "[fetch] Fetch failed: Received HTTP code 429 when trying to fetch 'https://support.google.com/adspolicy/answer/10922738'",
-      "[fetch] Fetch failed: Received HTTP code 429 when trying to fetch 'https://support.google.com/adspolicy/answer/6299717'",
-      "[fetch] Fetch failed: Received HTTP code 429 when trying to fetch 'https://support.google.com/google-ads/answer/9127662'",
-      "[fetch] Fetch failed: Received HTTP code 429 when trying to fetch 'https://support.google.com/adspolicy/answer/6023676'"
     ]
   }
 }

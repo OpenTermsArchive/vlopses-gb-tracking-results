@@ -1,7 +1,7 @@
 {
-  "status": "failed",
+  "status": "ok",
   "event": {
-    "date": "2027-01-01T01:52:31.681Z",
+    "date": "2027-01-01T13:54:06.370Z",
     "serviceName": "YouTube",
     "sourceDocuments": [
       {
@@ -15,7 +15,7 @@
           ".mobile-only"
         ],
         "mimeType": "text/html",
-        "snapshotId": "dbb7249b6f71c9d2512b9958f0adec232a182a99"
+        "snapshotId": "c4349c62fbd886e93609e1b8a8d3baef9cbef030"
       },
       {
         "id": "youtube-answer-2807684",
@@ -25,8 +25,8 @@
           "sc-client-feedback-inline-feedback-link",
           ".inline-feedback__trackr"
         ],
-        "mimeType": null,
-        "snapshotId": null
+        "mimeType": "text/html",
+        "snapshotId": "0bcc62c32af4256eadf5389f365408259c53f994"
       },
       {
         "id": "youtube-answer-2797454",
@@ -37,13 +37,9 @@
           "sc-client-feedback-inline-feedback-link",
           ".inline-feedback__trackr"
         ],
-        "mimeType": null,
-        "snapshotId": null
+        "mimeType": "text/html",
+        "snapshotId": "6900d951cbfa1d6b9cd48c19a9cfceb3fc7eb823"
       }
-    ],
-    "reasons": [
-      "[fetch] Fetch failed: Received HTTP code 429 when trying to fetch 'https://support.google.com/youtube/answer/2807684'",
-      "[fetch] Fetch failed: Received HTTP code 429 when trying to fetch 'https://support.google.com/youtube/answer/2797454'"
     ]
   }
 }
